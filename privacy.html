@@ -3,15 +3,21 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>سياسة الخصوصية · لوحة العمل</title>
-<meta name="description" content="كيف تجمع لوحة العمل بياناتك وتستخدمها وتحميها.">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;700&display=swap">
+<title>سياسة الخصوصية · فنجان</title>
+<meta name="description" content="كيف يجمع فنجان بياناتك وتستخدمها وتحميها.">
+<style>
+@font-face{font-family:"Readex Pro";src:url(assets/funjan/readex-pro-arabic-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}
+@font-face{font-family:"Readex Pro";src:url(assets/funjan/readex-pro-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+@font-face{font-family:"Readex Pro";src:url(assets/funjan/readex-pro-arabic-600-normal.woff2) format("woff2");font-weight:500 700;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}
+@font-face{font-family:"Readex Pro";src:url(assets/funjan/readex-pro-latin-600-normal.woff2) format("woff2");font-weight:500 700;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+</style>
+<link rel="icon" href="assets/funjan/favicon.svg" type="image/svg+xml">
 <script>try{var t=localStorage.getItem('wb-site-theme');if(t)document.documentElement.dataset.theme=t;}catch(e){}</script>
 <style>
-:root{--bg:#111318;--surface:#1a1d24;--line:#2a2e38;--text:#f2f3f5;--text2:#c3c7d1;--muted:#a4a9b6;--acc-text:#5fd39a;--line2:#3a3f4b;--line3:#4a505e;--warn:#e3c456;--warn2:#c9a227;--chip:#23302a;--chip-text:#8be3b6;color-scheme:dark}
-:root[data-theme=light]{--bg:#f7f5f0;--surface:#ffffff;--line:#e2ded4;--text:#16181d;--text2:#3d4250;--muted:#686d7c;--acc-text:#13784a;--line2:#cfcabe;--line3:#b9b4a8;--warn:#8a6a00;--warn2:#a88300;--chip:#e2f4ea;--chip-text:#13784a;color-scheme:light}
+:root{--bg:#0E1A14;--surface:#16241C;--line:#2A3A31;--text:#F5EDE1;--text2:#D6DDD8;--muted:#A8B5AD;--acc-text:#B7FF57;--line2:#2A3A31;--line3:#66796E;--warn:#F0B54A;--warn2:#F0B54A;--chip:#173A26;--chip-text:#B7FF57;color-scheme:dark}
+:root[data-theme=light]{--bg:#F5EDE1;--surface:#FFFDF8;--line:#E2D7C6;--text:#0E1A14;--text2:#2E3A33;--muted:#4E5C54;--acc-text:#3F6B0E;--line2:#E2D7C6;--line3:#7A8980;--warn:#8A5A00;--warn2:#8A5A00;--chip:#DDEFD8;--chip-text:#1E6B3A;color-scheme:light}
 
-body{margin:0;background:var(--bg);color:var(--text);font-family:'IBM Plex Sans Arabic',system-ui,sans-serif;line-height:1.85;font-size:17px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:'Readex Pro','IBM Plex Sans Arabic',system-ui,sans-serif;line-height:1.85;font-size:17px}
 main{max-width:760px;margin:0 auto;padding:32px 24px 72px}
 a{color:var(--acc-text)}
 .top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:28px}
@@ -26,19 +32,19 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:v
 </head>
 <body>
 <main>
-<div class="top"><a href="/">لوحة العمل</a><span><a href="/privacy.html" style="font-weight:400;color:var(--acc-text)">الخصوصية</a> · <a href="/terms.html" style="font-weight:400;color:var(--acc-text)">شروط الاستخدام</a></span></div>
+<div class="top"><a href="/" aria-label="فنجان — الرئيسية">فنجان</a><span><a href="/privacy.html" style="font-weight:400;color:var(--acc-text)">الخصوصية</a> · <a href="/terms.html" style="font-weight:400;color:var(--acc-text)">شروط الاستخدام</a></span></div>
 <h1>سياسة الخصوصية</h1>
-<p class="meta">آخر تحديث: 2 ديسمبر 2026 · تنطبق على تطبيق لوحة العمل في app.sugarfree.community</p>
-<p class="note">لوحة العمل الآن في مرحلة تجريبية مبكرة. نكتب هنا ما نجمعه فعلًا وكيف نستخدمه، بلغة واضحة، وسنحدّث هذه الصفحة كلما تغيّر شيء.</p>
+<p class="meta">آخر تحديث: 2 ديسمبر 2026 · تنطبق على تطبيق فنجان (المعروف سابقًا بـ«لوحة العمل») في app.sugarfree.community</p>
+<p class="note">فنجان الآن في مرحلة تجريبية مبكرة. نكتب هنا ما نجمعه فعلًا وكيف نستخدمه، بلغة واضحة، وسنحدّث هذه الصفحة كلما تغيّر شيء.</p>
 
 <h2>من نحن</h2>
-<p>«لوحة العمل» (WorkBoard) تطبيق ويب يساعد الشركات على تنظيم مهام فرقها حسب الدور. يمكنك التواصل معنا على <a href="mailto:hello@sugarfree.community">hello@sugarfree.community</a>.</p>
+<p>«فنجان» (Funjan) تطبيق ويب يساعد الشركات على إدارة مشاريعها ومهام فرقها حسب الدور. يمكنك التواصل معنا على <a href="mailto:hello@sugarfree.community">hello@sugarfree.community</a>.</p>
 
 <h2>ما الذي نجمعه</h2>
 <ul>
 <li><b>من حساب Google عند تسجيل الدخول:</b> اسمك، وبريدك الإلكتروني، ومعرّف حسابك لدى Google. لا نطلب أي صلاحية أخرى، ولا نصل إلى بريدك أو ملفاتك أو تقويمك.</li>
-<li><b>ما تكتبه أنت في التطبيق:</b> اسم شركتك وإجاباتك عن أسئلة نموذج العمل (القطاع، حجم الفريق، الهدف، وغيرها)، ومنصبك، والمهام والتعليقات، وبريد من تدعوهم إلى فريقك.</li>
-<li><b>بيانات تشغيلية:</b> سجل بالتعديلات على المهام (من عدّل ومتى) لحماية فريقك من الأخطاء، وبصمة مشفّرة لرمز جلسة الدخول، لا الرمز نفسه.</li>
+<li><b>ما تكتبه أنت في التطبيق:</b> اسم شركتك وإجاباتك عن أسئلة نموذج العمل (القطاع، حجم الفريق، الهدف، وغيرها)، ومنصبك، والمشاريع ومراحلها وميزانياتها، والمهام والتعليقات، وبريد من تدعوهم إلى فريقك.</li>
+<li><b>بيانات تشغيلية:</b> سجل بالتعديلات على المشاريع والمهام (من عدّل ومتى) لحماية فريقك من الأخطاء، وبصمة مشفّرة لرمز جلسة الدخول، لا الرمز نفسه.</li>
 </ul>
 <p>لا نستخدم أدوات تتبّع إعلانية ولا أدوات تحليل خارجية داخل التطبيق.</p>
 
@@ -52,7 +58,7 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:v
 
 <h2>من يرى بياناتك</h2>
 <ul>
-<li><b>زملاؤك في الشركة نفسها:</b> يرون المهام والتعليقات وأسماء الأعضاء ومناصبهم، بحسب صلاحية كل منهم (مالك، محرر، قراءة فقط).</li>
+<li><b>زملاؤك في الشركة نفسها:</b> يرون المشاريع والمهام والتعليقات وأسماء الأعضاء ومناصبهم، بحسب صلاحية كل منهم (مالك الشركة، مدير عام، موظف، مشاهد).</li>
 <li><b>مزوّدو الخدمة الذين نعتمد عليهم:</b> Google لتسجيل الدخول، وRender لاستضافة التطبيق وقاعدة البيانات. يعالجون البيانات لتشغيل الخدمة فقط.</li>
 <li><b>الجهات الرسمية:</b> عند وجود طلب نظامي ملزم فقط.</li>
 </ul>
