@@ -28,19 +28,43 @@ h2{font-size:1.2rem;margin:34px 0 8px}
 .note{border:1px solid var(--line2);background:var(--surface);border-radius:14px;padding:14px 18px;color:var(--text2)}
 ul{padding-inline-start:22px}li{margin:4px 0}
 footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+
+.site{max-width:1240px;margin:0 auto;padding:20px 24px 0}
+.site nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:var(--surface);border-radius:999px;padding:10px 12px 10px 24px;box-shadow:0 1px 2px rgba(14,26,20,.06),0 8px 24px rgba(14,26,20,.06)}
+.site .logo{display:flex}.site .logo img{height:40px;display:block}
+.site .logo .on-dark{display:none}:root:not([data-theme=light]) .site .logo .on-light{display:none}:root:not([data-theme=light]) .site .logo .on-dark{display:block}
+.site .links{display:flex;gap:24px;margin-inline-start:auto;font-size:15px;font-weight:500;flex-wrap:wrap}
+.site .links a{color:var(--muted);text-decoration:none}.site .links a[aria-current=page]{color:var(--text);font-weight:600}
+.site .cta{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;background:#B7FF57;color:#0E1A14;text-decoration:none;font-weight:600;font-size:15px}
+.back{display:inline-block;margin:0 0 18px;color:var(--muted);text-decoration:none;font-size:.95rem}.back:hover{color:var(--text)}
+.toc{border:1px solid var(--line2);background:var(--surface);border-radius:14px;padding:12px 18px;margin:0 0 8px}.toc b{display:block;margin-bottom:4px}.toc ol{margin:0;padding-inline-start:22px}
+.sitefoot{background:#0E1A14;color:#A8B5AD;margin-top:56px}
+.sitefoot .in{max-width:1240px;margin:0 auto;padding:40px 24px 28px;display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start;justify-content:space-between}
+.sitefoot img{height:48px;display:block}.sitefoot p{margin:14px 0 0;font-size:14px}
+.sitefoot .soc{display:flex;gap:12px;margin-top:16px}.sitefoot .soc a{color:#0E1A14;background:#B7FF57;width:40px;height:40px;border-radius:12px;display:grid;place-items:center}
+.sitefoot nav{display:flex;gap:22px;flex-wrap:wrap;font-size:14px}.sitefoot nav a{color:#F5EDE1;text-decoration:none}
+.sitefoot small{display:block;max-width:1240px;margin:0 auto;padding:0 24px 28px;font-size:12px;line-height:1.7}
+.totop{position:fixed;inset-inline-start:20px;bottom:20px;width:48px;height:48px;border-radius:999px;border:0;background:#B7FF57;color:#0E1A14;box-shadow:0 6px 20px rgba(14,26,20,.18);cursor:pointer;display:grid;place-items:center;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s}
+.totop.show{opacity:1;pointer-events:auto;transform:none}.totop:focus-visible{outline:3px solid var(--text);outline-offset:2px}
+h2{scroll-margin-top:16px}
+@media (max-width:640px){.site nav{border-radius:24px}.site .links{width:100%;order:3;margin:0;gap:18px}}
+@media (prefers-reduced-motion:reduce){.totop{transition:none}html{scroll-behavior:auto}}
+html{scroll-behavior:smooth}
 </style>
 </head>
 <body>
+<header class="site"><nav aria-label="فنجان"><a class="logo" href="/" aria-label="فنجان — الرئيسية"><img class="on-light" src="assets/funjan/lockup.svg" alt="فنجان Funjan.ai"><img class="on-dark" src="assets/funjan/lockup-on-dark.svg" alt="فنجان Funjan.ai"></a><div class="links"><a href="/">الرئيسية</a><a href="/privacy.html" aria-current="page">الخصوصية</a><a href="/terms.html">شروط الاستخدام</a></div><a class="cta" href="https://app.funjan.ai/">دخول</a></nav></header>
 <main>
-<div class="top"><a href="/" aria-label="فنجان — الرئيسية">فنجان</a><span><a href="/privacy.html" style="font-weight:400;color:var(--acc-text)">الخصوصية</a> · <a href="/terms.html" style="font-weight:400;color:var(--acc-text)">شروط الاستخدام</a></span></div>
-<h1>سياسة الخصوصية</h1>
+<a class="back" href="/">→ العودة إلى الصفحة الرئيسية</a>
+<h1 tabindex="-1">سياسة الخصوصية</h1>
 <p class="meta">آخر تحديث: 4 ديسمبر 2026 · تنطبق على تطبيق فنجان (الاسم الجديد لـ«لوحة العمل»، وقد يظهر الاسم القديم داخل التطبيق مؤقتًا) في app.funjan.ai، وكذلك على العنوان السابق app.sugarfree.community</p>
 <p class="note">فنجان الآن في مرحلة تجريبية مبكرة. نكتب هنا ما نجمعه فعلًا وكيف نستخدمه، بلغة واضحة، وسنحدّث هذه الصفحة كلما تغيّر شيء.</p>
+<nav class="toc" aria-label="المحتويات"><b>المحتويات</b><ol><li><a href="#s1">من نحن</a></li><li><a href="#s2">ما الذي نجمعه</a></li><li><a href="#s3">التقويم والمهام (اختياري)</a></li><li><a href="#s4">كيف نستخدمها</a></li><li><a href="#s5">من يرى بياناتك</a></li><li><a href="#s6">أين تُحفظ</a></li><li><a href="#s7">مدة الاحتفاظ والحذف</a></li><li><a href="#s8">حقوقك</a></li><li><a href="#s9">المتصفح والتخزين المحلي</a></li><li><a href="#s10">الأطفال</a></li><li><a href="#s11">التعديلات</a></li><li><a href="#s12" lang="en" dir="ltr">English summary</a></li></ol></nav>
 
-<h2>من نحن</h2>
+<h2 id="s1">من نحن</h2>
 <p>«فنجان» (Funjan) تطبيق ويب يساعد الشركات على إدارة مشاريعها ومهام فرقها حسب الدور. يمكنك التواصل معنا على <a href="mailto:hello@funjan.ai">hello@funjan.ai</a>.</p>
 
-<h2>ما الذي نجمعه</h2>
+<h2 id="s2">ما الذي نجمعه</h2>
 <ul>
 <li><b>من حساب Google أو Microsoft عند تسجيل الدخول:</b> اسمك، وبريدك الإلكتروني، ومعرّف حسابك لدى المزوّد. تسجيل الدخول وحده لا يمنحنا أي وصول إلى بريدك أو ملفاتك أو تقويمك.</li>
 <li><b>من تقويمك ومهامك، فقط إذا ربطتها بنفسك:</b> انظر قسم «التقويم والمهام» أدناه.</li>
@@ -49,7 +73,7 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:v
 </ul>
 <p>لا نستخدم أدوات تتبّع إعلانية ولا أدوات تحليل خارجية داخل التطبيق.</p>
 
-<h2>التقويم والمهام (اختياري)</h2>
+<h2 id="s3">التقويم والمهام (اختياري)</h2>
 <p>من «الإعدادات» داخل التطبيق، قسم «التقويم والمهام»، تستطيع أن تربط تقويم Google ومهام Google، أو تقويم Outlook ومهام Microsoft To Do. الربط اختياري، ويطلب منك المزوّد موافقتك الصريحة على الصلاحيات التالية:</p>
 <ul>
 <li><b>Google:</b> ‏<span dir="ltr">calendar.events</span> لقراءة أحداث تقويمك وإنشاء الاجتماعات التي تطلبها، و<span dir="ltr">tasks.readonly</span> لقراءة مهامك دون تعديلها، و<span dir="ltr">openid</span> و<span dir="ltr">email</span> لمعرفة الحساب المربوط.</li>
@@ -65,7 +89,7 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:v
 <p><b>فصل الربط:</b> تستطيع فصل أي حساب في أي وقت من «الإعدادات» ← «التقويم والمهام»، فنحذف رمزه فورًا ونطلب من Google إلغاءه. ويمكنك أيضًا إلغاء الوصول من <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener">إعدادات حسابك في Google</a> أو من <a href="https://myapps.microsoft.com" target="_blank" rel="noopener">صفحة تطبيقاتك في Microsoft</a>.</p>
 <p class="note"><b>الالتزام بسياسة Google:</b> استخدام فنجان للمعلومات التي يتلقاها من واجهات Google البرمجية ونقلها إلى أي تطبيق آخر يلتزم بـ<a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener">سياسة بيانات المستخدمين لخدمات Google API</a>، بما فيها متطلبات الاستخدام المحدود (Limited Use). لا نستخدم هذه البيانات للإعلانات، ولا نبيعها، ولا ننقلها لأي طرف إلا لتشغيل الميزات أعلاه أو بطلب نظامي ملزم، ولا يقرؤها أي إنسان إلا بموافقتك الصريحة أو لأغراض أمنية أو نظامية، ولا نستخدمها لتدريب نماذج الذكاء الاصطناعي.</p>
 
-<h2>كيف نستخدمها</h2>
+<h2 id="s4">كيف نستخدمها</h2>
 <ul>
 <li>لتسجيل دخولك، وعرض لوحة شركتك ومهامها لك ولزملائك المدعوّين فقط.</li>
 <li>لعرض مواعيدك ومهامك وإنشاء الاجتماعات إذا ربطت تقويمك، كما في قسم «التقويم والمهام».</li>
@@ -74,17 +98,17 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:v
 </ul>
 <p><b>لا نبيع بياناتك، ولا نشاركها لأغراض إعلانية.</b></p>
 
-<h2>من يرى بياناتك</h2>
+<h2 id="s5">من يرى بياناتك</h2>
 <ul>
 <li><b>زملاؤك في الشركة نفسها:</b> يرون المشاريع والمهام والتعليقات وأسماء الأعضاء ومناصبهم، بحسب صلاحية كل منهم (مالك الشركة، مدير عام، موظف، مشاهد).</li>
 <li><b>مزوّدو الخدمة الذين نعتمد عليهم:</b> Google وMicrosoft لتسجيل الدخول وللتقويم والمهام إذا ربطتها، وRender لاستضافة التطبيق وقاعدة البيانات. يعالجون البيانات لتشغيل الخدمة فقط.</li>
 <li><b>الجهات الرسمية:</b> عند وجود طلب نظامي ملزم فقط.</li>
 </ul>
 
-<h2>أين تُحفظ</h2>
+<h2 id="s6">أين تُحفظ</h2>
 <p>تُحفظ البيانات في قاعدة بيانات لدى Render في مدينة فرانكفورت بألمانيا، أي خارج المملكة العربية السعودية. ينتقل الاتصال بين متصفحك والخادم مشفّرًا عبر HTTPS.</p>
 
-<h2>مدة الاحتفاظ والحذف</h2>
+<h2 id="s7">مدة الاحتفاظ والحذف</h2>
 <ul>
 <li>جلسة الدخول تنتهي تلقائيًا بعد 24 ساعة على الأكثر، أو عند إغلاق تبويب المتصفح.</li>
 <li>بيانات شركتك تبقى ما دام حسابها قائمًا. يستطيع مالك الشركة حذفها نهائيًا بنفسه من صفحة «الإعدادات»، فتُحذف فورًا مع مهامها وتعليقاتها وسجلها وأعضائها. ويستطيع أي عضو مغادرة الشركة من الصفحة نفسها.</li>
@@ -93,20 +117,20 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:v
 <li>إذا أزالك مالك الشركة من فريقه، تفقد الوصول إلى بياناتها فورًا.</li>
 </ul>
 
-<h2>حقوقك</h2>
+<h2 id="s8">حقوقك</h2>
 <p>لك أن تطلب نسخة من بياناتك، أو تصحيحها، أو حذفها، أو أن تسأل عن طريقة معالجتها، وفق نظام حماية البيانات الشخصية في المملكة العربية السعودية. راسلنا وسنرد خلال 30 يومًا.</p>
 
-<h2>المتصفح والتخزين المحلي</h2>
+<h2 id="s9">المتصفح والتخزين المحلي</h2>
 <p>يحفظ التطبيق رمز جلستك في «تخزين الجلسة» بالمتصفح (يُمسح بإغلاق التبويب). ويحفظ في «التخزين المحلي» بالمتصفح تفضيلاتك وترتيب أعمدة جدول المشاريع، وتحفظ صفحتا الخصوصية والشروط اختيارك للوضع الفاتح أو الغامق. هذه تبقى في جهازك ولا تُرسل إلينا. لا نستخدم ملفات تعريف ارتباط إعلانية.</p>
 
-<h2>الأطفال</h2>
+<h2 id="s10">الأطفال</h2>
 <p>الخدمة موجّهة للشركات وموظفيها، وليست مخصصة لمن هم دون 18 عامًا.</p>
 
-<h2>التعديلات</h2>
+<h2 id="s11">التعديلات</h2>
 <p>إذا غيّرنا هذه السياسة تغييرًا جوهريًا، نحدّث تاريخها أعلاه ونُعلم مالكي الحسابات عبر البريد قبل سريان التغيير.</p>
 
 <section lang="en" dir="ltr" style="margin-top:48px;padding-top:18px;border-top:1px solid var(--line)">
-<h2>English summary</h2>
+<h2 id="s12">English summary</h2>
 <p>Funjan (app.funjan.ai) is a web app that helps companies manage projects and team tasks. Contact: <a href="mailto:hello@funjan.ai">hello@funjan.ai</a>.</p>
 <p><b>Sign-in:</b> with Google or Microsoft we receive only your name, email address and account ID.</p>
 <p><b>Calendar and tasks (optional, user-initiated):</b> if you connect Google Calendar/Tasks (scopes <code>calendar.events</code>, <code>tasks.readonly</code>, plus <code>openid</code>/<code>email</code> to identify the account) or Outlook/Microsoft To Do (<code>Calendars.ReadWrite</code>, <code>Tasks.Read</code>, <code>offline_access</code>), we use them only to (1) show you, and only you, your events from 3 hours ago to 48 hours ahead, join links, scheduling conflicts and your open tasks, and (2) create a calendar event with a Meet/Teams link when you click "Schedule meeting", inviting only the attendees you choose (the invitation is sent by your own calendar). When you create such a meeting from a customer record, a note with its title, time and join link is added to that customer's activity log, visible to your company's users with sales access; attendee emails are not stored there. We do not store your existing events or tasks in our database (they are cached in server memory for 2 minutes), we keep invited attendee addresses in server memory for up to 24 hours only to prevent invitation abuse, we do not modify or delete existing events or tasks, and we do not read your email. We store the connected account email, granted scopes and the provider's refresh token, encrypted with AES-256-GCM. You can disconnect at any time in the app; we delete the token immediately and ask Google to revoke it.</p>
@@ -114,7 +138,14 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:v
 <p><b>Hosting:</b> Render (Frankfurt, Germany), HTTPS in transit. To request access, correction or deletion of your data, email <a href="mailto:hello@funjan.ai">hello@funjan.ai</a>; we respond within 30 days.</p>
 </section>
 
-<footer>للتواصل في أي شأن يخص بياناتك أو هذه السياسة: <a href="mailto:hello@funjan.ai">hello@funjan.ai</a><br>تابع فنجان: <a href="https://www.instagram.com/funjan.ai/" target="_blank" rel="noopener">إنستقرام</a> · <a href="https://www.facebook.com/profile.php?id=61597158390736" target="_blank" rel="noopener">فيسبوك</a></footer>
+<p class="note">للتواصل في أي شأن يخص بياناتك أو هذه السياسة: <a href="mailto:hello@funjan.ai">hello@funjan.ai</a></p>
 </main>
+<footer class="sitefoot"><div class="in"><div><img src="assets/funjan/lockup-on-dark.svg" alt="فنجان Funjan.ai"><p>رفيقك في كل يوم عمل. · من السعودية إلى العالم.</p><div class="soc" aria-label="حسابات فنجان">
+<a href="https://www.instagram.com/funjan.ai/" target="_blank" rel="noopener" aria-label="فنجان على إنستقرام"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+<a href="https://www.facebook.com/profile.php?id=61597158390736" target="_blank" rel="noopener" aria-label="فنجان على فيسبوك"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v7h4v-7H17l.5-4h-4V8.8c0-.5.3-.8.5-.8z"/></svg></a>
+</div></div><nav aria-label="روابط"><a href="/">الرئيسية</a><a href="/privacy.html">الخصوصية</a><a href="/terms.html">الشروط</a><a href="mailto:hello@funjan.ai" dir="ltr">hello@funjan.ai</a></nav></div>
+<small>فنجان · نسخة تجريبية مبكرة. منتج مستقل غير تابع لشركة Google. ‏Google علامة تجارية لشركة Google LLC.</small></footer>
+<button class="totop" type="button" aria-label="إلى أعلى الصفحة"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>(function(){var b=document.querySelector('.totop');function f(){b.classList.toggle('show',window.scrollY>500)}window.addEventListener('scroll',f,{passive:true});f();b.addEventListener('click',function(){window.scrollTo({top:0});document.querySelector('h1').focus({preventScroll:true})})})();</script>
 </body>
 </html>

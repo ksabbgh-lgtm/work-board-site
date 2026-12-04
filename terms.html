@@ -28,29 +28,53 @@ h2{font-size:1.2rem;margin:34px 0 8px}
 .note{border:1px solid var(--line2);background:var(--surface);border-radius:14px;padding:14px 18px;color:var(--text2)}
 ul{padding-inline-start:22px}li{margin:4px 0}
 footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:var(--muted);font-size:.95rem}
+
+.site{max-width:1240px;margin:0 auto;padding:20px 24px 0}
+.site nav{display:flex;align-items:center;gap:20px;flex-wrap:wrap;background:var(--surface);border-radius:999px;padding:10px 12px 10px 24px;box-shadow:0 1px 2px rgba(14,26,20,.06),0 8px 24px rgba(14,26,20,.06)}
+.site .logo{display:flex}.site .logo img{height:40px;display:block}
+.site .logo .on-dark{display:none}:root:not([data-theme=light]) .site .logo .on-light{display:none}:root:not([data-theme=light]) .site .logo .on-dark{display:block}
+.site .links{display:flex;gap:24px;margin-inline-start:auto;font-size:15px;font-weight:500;flex-wrap:wrap}
+.site .links a{color:var(--muted);text-decoration:none}.site .links a[aria-current=page]{color:var(--text);font-weight:600}
+.site .cta{display:inline-flex;align-items:center;min-height:44px;padding:0 22px;border-radius:999px;background:#B7FF57;color:#0E1A14;text-decoration:none;font-weight:600;font-size:15px}
+.back{display:inline-block;margin:0 0 18px;color:var(--muted);text-decoration:none;font-size:.95rem}.back:hover{color:var(--text)}
+.toc{border:1px solid var(--line2);background:var(--surface);border-radius:14px;padding:12px 18px;margin:0 0 8px}.toc b{display:block;margin-bottom:4px}.toc ol{margin:0;padding-inline-start:22px}
+.sitefoot{background:#0E1A14;color:#A8B5AD;margin-top:56px}
+.sitefoot .in{max-width:1240px;margin:0 auto;padding:40px 24px 28px;display:flex;flex-wrap:wrap;gap:28px;align-items:flex-start;justify-content:space-between}
+.sitefoot img{height:48px;display:block}.sitefoot p{margin:14px 0 0;font-size:14px}
+.sitefoot .soc{display:flex;gap:12px;margin-top:16px}.sitefoot .soc a{color:#0E1A14;background:#B7FF57;width:40px;height:40px;border-radius:12px;display:grid;place-items:center}
+.sitefoot nav{display:flex;gap:22px;flex-wrap:wrap;font-size:14px}.sitefoot nav a{color:#F5EDE1;text-decoration:none}
+.sitefoot small{display:block;max-width:1240px;margin:0 auto;padding:0 24px 28px;font-size:12px;line-height:1.7}
+.totop{position:fixed;inset-inline-start:20px;bottom:20px;width:48px;height:48px;border-radius:999px;border:0;background:#B7FF57;color:#0E1A14;box-shadow:0 6px 20px rgba(14,26,20,.18);cursor:pointer;display:grid;place-items:center;opacity:0;pointer-events:none;transform:translateY(8px);transition:opacity .2s,transform .2s}
+.totop.show{opacity:1;pointer-events:auto;transform:none}.totop:focus-visible{outline:3px solid var(--text);outline-offset:2px}
+h2{scroll-margin-top:16px}
+@media (max-width:640px){.site nav{border-radius:24px}.site .links{width:100%;order:3;margin:0;gap:18px}}
+@media (prefers-reduced-motion:reduce){.totop{transition:none}html{scroll-behavior:auto}}
+html{scroll-behavior:smooth}
 </style>
 </head>
 <body>
+<header class="site"><nav aria-label="فنجان"><a class="logo" href="/" aria-label="فنجان — الرئيسية"><img class="on-light" src="assets/funjan/lockup.svg" alt="فنجان Funjan.ai"><img class="on-dark" src="assets/funjan/lockup-on-dark.svg" alt="فنجان Funjan.ai"></a><div class="links"><a href="/">الرئيسية</a><a href="/privacy.html">الخصوصية</a><a href="/terms.html" aria-current="page">شروط الاستخدام</a></div><a class="cta" href="https://app.funjan.ai/">دخول</a></nav></header>
 <main>
-<div class="top"><a href="/" aria-label="فنجان — الرئيسية">فنجان</a><span><a href="/privacy.html" style="font-weight:400;color:var(--acc-text)">الخصوصية</a> · <a href="/terms.html" style="font-weight:400;color:var(--acc-text)">شروط الاستخدام</a></span></div>
-<h1>شروط الاستخدام</h1>
+<a class="back" href="/">→ العودة إلى الصفحة الرئيسية</a>
+<h1 tabindex="-1">شروط الاستخدام</h1>
 <p class="meta">آخر تحديث: 2 ديسمبر 2026 · تنطبق على تطبيق فنجان (الاسم الجديد لـ«لوحة العمل»، وقد يظهر الاسم القديم داخل التطبيق مؤقتًا) في app.funjan.ai، وكذلك على العنوان السابق app.sugarfree.community</p>
 <p class="note">فنجان الآن في مرحلة تجريبية مجانية. بتسجيل دخولك واستخدامك التطبيق، فأنت توافق على هذه الشروط.</p>
+<nav class="toc" aria-label="المحتويات"><b>المحتويات</b><ol><li><a href="#s1">الخدمة</a></li><li><a href="#s2">حسابك</a></li><li><a href="#s3">بياناتك ملكك</a></li><li><a href="#s4">الاستخدام المقبول</a></li><li><a href="#s5">المرحلة التجريبية</a></li><li><a href="#s6">حدود المسؤولية</a></li><li><a href="#s7">الإيقاف والإنهاء</a></li><li><a href="#s8">النظام الحاكم</a></li><li><a href="#s9">التعديلات</a></li></ol></nav>
 
-<h2>الخدمة</h2>
+<h2 id="s1">الخدمة</h2>
 <p>«فنجان» (Funjan) أداة لإدارة مشاريع الشركات ومهام فرقها، بمراحل وصلاحيات حسب الدور. نقدّمها في مرحلتها التجريبية مجانًا، وقد نضيف ميزات أو نغيّرها أو نوقف بعضها. إن قررنا فرض رسوم لاحقًا، فسنُعلمك مسبقًا ولن تُحاسب على شيء دون موافقتك.</p>
 
-<h2>حسابك</h2>
+<h2 id="s2">حسابك</h2>
 <ul>
 <li>تدخل بحساب Google، وأنت مسؤول عمّا يحدث في حسابك.</li>
 <li>من يُنشئ شركة يصبح مالكها، ويحدد من يدعوه إليها وصلاحية كل عضو. والمالك مسؤول عن دعوة الأشخاص الصحيحين فقط.</li>
 <li>يجب أن تكون في الثامنة عشرة أو أكثر، أو أن تستخدم التطبيق ضمن عملك لدى جهة توظفك.</li>
 </ul>
 
-<h2>بياناتك ملكك</h2>
+<h2 id="s3">بياناتك ملكك</h2>
 <p>ما تُدخله أنت وفريقك من مهام وتعليقات ومعلومات يبقى ملك شركتك. وتمنحنا فقط الحق اللازم لحفظه وعرضه لك ولزملائك وتشغيل الخدمة. التفاصيل في <a href="/privacy.html">سياسة الخصوصية</a>.</p>
 
-<h2>الاستخدام المقبول</h2>
+<h2 id="s4">الاستخدام المقبول</h2>
 <p>لا يجوز استخدام التطبيق في:</p>
 <ul>
 <li>محاولة الوصول إلى بيانات شركة أخرى أو حسابات غيرك.</li>
@@ -59,22 +83,29 @@ footer{margin-top:48px;padding-top:18px;border-top:1px solid var(--line);color:v
 </ul>
 <p>إذا وجدت ثغرة أمنية، فراسلنا على <a href="mailto:hello@funjan.ai">hello@funjan.ai</a> ونشكرك عليها.</p>
 
-<h2>المرحلة التجريبية</h2>
+<h2 id="s5">المرحلة التجريبية</h2>
 <p>التطبيق في نسخة تجريبية، ويُقدَّم «كما هو». نبذل جهدنا ليعمل باستمرار وتُحفظ بياناتك بأمان، لكن لا نضمن خلوّه من الأعطال. لا تجعله المكان الوحيد لمعلومات لا تحتمل فقدها.</p>
 
-<h2>حدود المسؤولية</h2>
+<h2 id="s6">حدود المسؤولية</h2>
 <p>إلى الحد الذي تسمح به الأنظمة، لا نتحمل مسؤولية الخسائر غير المباشرة الناتجة عن استخدام الخدمة أو تعذّرها، ولا تتجاوز مسؤوليتنا في كل الأحوال ما دفعته لنا خلال الأشهر الاثني عشر السابقة، وهو صفر في المرحلة المجانية.</p>
 
-<h2>الإيقاف والإنهاء</h2>
+<h2 id="s7">الإيقاف والإنهاء</h2>
 <p>لك أن تتوقف عن الاستخدام وتطلب حذف بياناتك في أي وقت. ولنا أن نوقف حسابًا يخالف هذه الشروط، مع إبلاغ صاحبه متى أمكن.</p>
 
-<h2>النظام الحاكم</h2>
+<h2 id="s8">النظام الحاكم</h2>
 <p>تخضع هذه الشروط لأنظمة المملكة العربية السعودية.</p>
 
-<h2>التعديلات</h2>
+<h2 id="s9">التعديلات</h2>
 <p>إذا غيّرنا هذه الشروط تغييرًا جوهريًا، نحدّث تاريخها أعلاه ونُعلم مالكي الحسابات قبل سريانها.</p>
 
-<footer>للتواصل في أي شأن يخص بياناتك أو هذه الشروط: <a href="mailto:hello@funjan.ai">hello@funjan.ai</a><br>تابع فنجان: <a href="https://www.instagram.com/funjan.ai/" target="_blank" rel="noopener">إنستقرام</a> · <a href="https://www.facebook.com/profile.php?id=61597158390736" target="_blank" rel="noopener">فيسبوك</a></footer>
+<p class="note">للتواصل في أي شأن يخص بياناتك أو هذه الشروط: <a href="mailto:hello@funjan.ai">hello@funjan.ai</a></p>
 </main>
+<footer class="sitefoot"><div class="in"><div><img src="assets/funjan/lockup-on-dark.svg" alt="فنجان Funjan.ai"><p>رفيقك في كل يوم عمل. · من السعودية إلى العالم.</p><div class="soc" aria-label="حسابات فنجان">
+<a href="https://www.instagram.com/funjan.ai/" target="_blank" rel="noopener" aria-label="فنجان على إنستقرام"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/></svg></a>
+<a href="https://www.facebook.com/profile.php?id=61597158390736" target="_blank" rel="noopener" aria-label="فنجان على فيسبوك"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M14 8h3V4h-3c-2.8 0-4.5 1.8-4.5 4.6V11H7v4h2.5v7h4v-7H17l.5-4h-4V8.8c0-.5.3-.8.5-.8z"/></svg></a>
+</div></div><nav aria-label="روابط"><a href="/">الرئيسية</a><a href="/privacy.html">الخصوصية</a><a href="/terms.html">الشروط</a><a href="mailto:hello@funjan.ai" dir="ltr">hello@funjan.ai</a></nav></div>
+<small>فنجان · نسخة تجريبية مبكرة. منتج مستقل غير تابع لشركة Google. ‏Google علامة تجارية لشركة Google LLC.</small></footer>
+<button class="totop" type="button" aria-label="إلى أعلى الصفحة"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 19V5M5 12l7-7 7 7"/></svg></button>
+<script>(function(){var b=document.querySelector('.totop');function f(){b.classList.toggle('show',window.scrollY>500)}window.addEventListener('scroll',f,{passive:true});f();b.addEventListener('click',function(){window.scrollTo({top:0});document.querySelector('h1').focus({preventScroll:true})})})();</script>
 </body>
 </html>
