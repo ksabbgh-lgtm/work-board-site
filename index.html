@@ -3,9 +3,9 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>فنجان · كل قسم يسلّم للي بعده، ولا خطوة تضيع</title>
+<title>فنجان: كل قسم يسلّم للي بعده، ولا خطوة تضيع</title>
 <meta name="description" content="المهام والمشاريع والصفقات والعقود والفواتير بمكان واحد، وكل واحد يوصله تنبيه لما يجي دوره. منصة لإدارة الشركات السعودية، مجانية في المرحلة التجريبية.">
-<meta property="og:title" content="فنجان · كل قسم يسلّم للي بعده، ولا خطوة تضيع">
+<meta property="og:title" content="فنجان: كل قسم يسلّم للي بعده، ولا خطوة تضيع">
 <meta property="og:description" content="دورة العمل والمهام والمشاريع والمبيعات والمالية والفريق، بمكان واحد. مجاني في المرحلة التجريبية.">
 <meta property="og:image" content="https://funjan.ai/assets/funjan/leaf.jpg">
 <meta name="theme-color" content="#0B1510">
@@ -13,7 +13,12 @@
 <link rel="apple-touch-icon" href="assets/funjan/app-icon.svg">
 <link rel="preload" href="assets/funjan/readex-pro-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="assets/funjan/baloo-bhaijaan-2-arabic-800-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script>document.documentElement.classList.add('js')</script>
 <style>
+/* Hallmark · redesign: full · genre: modern-minimal · theme: brand (Funjan, locked) · posture: committed · surface: absolute
+ * idea: one sentence, the handoff between departments, shown twice: the product doing it, then a machine that is it
+ * hero: product sample (the real app, dark mode) · nav: solid bar, five anchors, one sign-in · footer: one line
+ * waive 47b · one app frame, the app itself is what is sold, no browser chrome · data: sample · v2.0.0 */
 @font-face{font-family:"Readex Pro";src:url(assets/funjan/readex-pro-arabic-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}
 @font-face{font-family:"Readex Pro";src:url(assets/funjan/readex-pro-latin-400-normal.woff2) format("woff2");font-weight:400;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
 @font-face{font-family:"Readex Pro";src:url(assets/funjan/readex-pro-arabic-500-normal.woff2) format("woff2");font-weight:500;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}
@@ -22,191 +27,249 @@
 @font-face{font-family:"Readex Pro";src:url(assets/funjan/readex-pro-latin-600-normal.woff2) format("woff2");font-weight:600 700;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
 @font-face{font-family:"Baloo Bhaijaan 2";src:url(assets/funjan/baloo-bhaijaan-2-arabic-800-normal.woff2) format("woff2");font-weight:800;font-display:swap;unicode-range:U+0600-06FF,U+0750-077F,U+FB50-FDFF,U+FE70-FEFF,U+200C-200E}
 @font-face{font-family:"Baloo Bhaijaan 2";src:url(assets/funjan/baloo-bhaijaan-2-latin-800-normal.woff2) format("woff2");font-weight:800;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
-:root{--ink:#0B1510;--ink2:#12201A;--line:rgba(245,237,225,.12);--line2:rgba(245,237,225,.2);--paper:#F5EDE1;--mute:rgba(245,237,225,.62);--faint:rgba(245,237,225,.56);--lime:#B7FF57;--leaf:#3F6B0E;--ok:#7FD99A}
+:root{
+ --color-ink:#0B1510;--color-ink-2:#12201A;--color-app:#0E1A14;--color-app-band:#0A140F;--color-app-tab:#122019;--color-app-surface:#16241C;
+ --color-paper:#F5EDE1;--color-mute:rgba(245,237,225,.66);--color-faint:rgba(245,237,225,.56);--color-line:rgba(245,237,225,.12);--color-line-2:rgba(245,237,225,.22);--color-wash:rgba(245,237,225,.07);--color-wash-2:rgba(245,237,225,.12);
+ --color-accent:#B7FF57;--color-accent-ink:#0B1510;--color-accent-soft:rgba(183,255,87,.14);--color-accent-line:rgba(183,255,87,.55);--color-ok:#7FD99A;--color-ok-line:rgba(127,217,154,.5);--color-bad:#FF8A7A;--color-bad-line:rgba(255,138,122,.5);
+ --color-sand:#F5EDE1;--color-sand-2:#EDE3D4;--color-on-sand:#0E1A14;--color-on-sand-mute:#4E5C54;--color-sand-line:#E2D7C6;
+ --shadow-win:0 40px 80px -30px rgba(0,0,0,.6);--shadow-glow:rgba(183,255,87,.10);
+ --font-body:"Readex Pro",system-ui,sans-serif;--font-display:"Baloo Bhaijaan 2","Readex Pro",sans-serif;--font-mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+ --ease:cubic-bezier(.2,.8,.2,1);--spring:cubic-bezier(.34,1.45,.64,1);
+}
 *{box-sizing:border-box}
+html,body{overflow-x:clip}
 html{scroll-behavior:smooth}
-body{margin:0;background:var(--ink);color:var(--paper);font-family:"Readex Pro",system-ui,sans-serif;line-height:1.6;-webkit-font-smoothing:antialiased}
+::selection{background:var(--color-accent);color:var(--color-accent-ink)}
+html{scrollbar-color:var(--color-line-2) var(--color-ink)}
+body{margin:0;background:var(--color-ink);color:var(--color-paper);font-family:var(--font-body);line-height:1.6;-webkit-font-smoothing:antialiased}
 a{color:inherit}
-a:focus-visible,button:focus-visible{outline:2px solid var(--lime);outline-offset:3px;border-radius:12px}
+a:focus-visible,button:focus-visible,summary:focus-visible,[tabindex]:focus-visible{outline:2px solid var(--color-accent);outline-offset:4px;border-radius:12px;transition:none}
+h1,h2{text-wrap:balance;overflow-wrap:break-word;min-width:0}
 .wrap{max-width:1200px;margin:0 auto;padding:0 24px}
-.mono{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;letter-spacing:0;direction:ltr;unicode-bidi:isolate}
-.disp{font-family:"Baloo Bhaijaan 2","Readex Pro",sans-serif;font-weight:800;letter-spacing:0}
-.btn{display:inline-flex;align-items:center;gap:8px;min-height:46px;padding:0 22px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--line2);color:var(--paper);background:transparent;transition:border-color .2s,background .2s}
-.btn:hover{border-color:var(--paper)}
-.btn.go{background:var(--lime);color:var(--ink);border-color:var(--lime)}
-.btn.go:hover{background:#cbff82}
-.chip{display:inline-flex;align-items:center;gap:8px;height:30px;padding:0 12px;border:1px solid var(--line2);border-radius:8px;font-size:13px;color:var(--mute)}
-.dot{width:7px;height:7px;border-radius:50%;background:var(--ok);box-shadow:0 0 0 4px rgba(127,217,154,.15)}
+.mono{font-family:var(--font-mono);letter-spacing:0;direction:ltr;unicode-bidi:isolate}
+.disp{font-family:var(--font-display);font-weight:800;letter-spacing:0}
+.btn{display:inline-flex;align-items:center;gap:8px;min-height:48px;padding:0 24px;border-radius:999px;text-decoration:none;font-weight:600;font-size:15px;border:1px solid var(--color-line-2);color:var(--color-paper);background:transparent;transition:border-color .2s,background-color .2s,transform .14s var(--ease)}
+.btn:hover{border-color:var(--color-paper)}
+.btn:active{transform:scale(.97)}
+.btn.go{background:var(--color-paper);color:var(--color-ink);border-color:var(--color-paper)}
+.btn.go:hover{background:var(--color-sand-2)}
 /* nav */
-header{position:sticky;top:0;z-index:5;background:rgba(11,21,16,.72);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border-bottom:1px solid var(--line)}
+header{position:sticky;top:0;z-index:5;background:var(--color-ink);border-bottom:1px solid var(--color-line)}
 nav{display:flex;align-items:center;gap:28px;height:68px}
-nav .links{display:flex;gap:26px;margin-inline-start:auto;font-size:14.5px;color:var(--mute)}
-nav .links a{text-decoration:none}nav .links a:hover{color:var(--paper)}
-nav .status{font-size:12.5px;color:var(--mute);display:inline-flex;align-items:center;gap:8px;padding:6px 12px;border:1px solid var(--line);border-radius:999px}
+nav .links{display:flex;gap:24px;margin-inline-start:auto;font-size:15px;color:var(--color-mute)}
+nav .links a{text-decoration:none;transition:color .2s}nav .links a:hover{color:var(--color-paper)}
+nav .status{font-size:13px;color:var(--color-mute)}
 /* hero */
-.hero{position:relative;padding:72px 0 40px;overflow:hidden}
-.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(600px 360px at 22% 48%,rgba(183,255,87,.10),transparent 70%),radial-gradient(1px 1px at 1px 1px,rgba(245,237,225,.10) 1px,transparent 0) 0 0/28px 28px;pointer-events:none;-webkit-mask-image:linear-gradient(#000 70%,transparent);mask-image:linear-gradient(#000 70%,transparent)}
+.hero{position:relative;padding:64px 0 48px}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(600px 360px at 22% 48%,var(--shadow-glow),transparent 70%);pointer-events:none}
 .hero .grid{position:relative;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:48px;align-items:center}
-.hero h1{font-size:clamp(40px,5.4vw,70px);line-height:1.12;margin:22px 0 0}
-.hero h1 em{font-style:normal;color:#8F968F}
-.hero p.lead{font-size:18px;color:var(--mute);max-width:34ch;margin:20px 0 28px}
+.hero h1{font-size:clamp(40px,5.2vw,68px);line-height:1.12;margin:0}
+.hero h1 span{display:block;font-size:.72em;margin-top:8px}
+.hero p.lead{font-size:18px;color:var(--color-mute);max-width:36ch;margin:20px 0 28px}
 .hero .ctas{display:flex;gap:12px;flex-wrap:wrap}
-.hero .note{margin-top:14px;font-size:13px;color:var(--faint)}
-/* the app window */
+.hero .note{margin-top:16px;font-size:13px;color:var(--color-faint)}
+/* the app window: the real app, night mode */
 .stage{perspective:1600px}
-.win{border:1px solid var(--line2);border-radius:20px;background:linear-gradient(180deg,rgba(18,32,26,.94),rgba(11,21,16,.94));box-shadow:0 40px 80px -30px rgba(0,0,0,.6),inset 0 1px 0 rgba(245,237,225,.06);transform:rotateY(-7deg) rotateX(3deg);transform-origin:right center;transition:transform 1.2s cubic-bezier(.2,.7,.2,1);overflow:hidden}
+.win{border:0;border-radius:20px;background:var(--color-app);box-shadow:var(--shadow-win);transform:rotateY(-6deg) rotateX(3deg);transform-origin:right center;transition:transform 1.2s var(--ease);overflow:hidden}
 .stage:hover .win{transform:rotateY(-2deg) rotateX(1deg)}
-.win-h{display:flex;align-items:center;gap:12px;padding:12px 16px;border-bottom:1px solid var(--line);font-size:13px}
-.win-h b{font-weight:600}.win-h .sp{margin-inline-start:auto;color:var(--faint);font-size:12px}
-.app{display:grid;grid-template-columns:150px minmax(0,1fr)}
-.rail{display:flex;flex-direction:column;gap:2px;padding:10px 8px;border-inline-end:1px solid var(--line)}
-.rail button{position:relative;font:inherit;font-size:13px;text-align:start;color:var(--mute);background:none;border:0;border-radius:10px;padding:9px 10px;min-height:36px;cursor:pointer;overflow:hidden;transition:color .2s,background .2s}
-.rail button:hover{color:var(--paper)}
-.rail button[aria-selected=true]{color:var(--paper);background:rgba(245,237,225,.07)}
-.rail button[aria-selected=true]:after{content:"";position:absolute;inset-inline-start:10px;inset-inline-end:10px;bottom:4px;height:2px;border-radius:2px;background:var(--paper);transform-origin:right;transform:scaleX(0)}
-.app.run .rail button[aria-selected=true]:after{animation:bar var(--dur,5s) linear forwards}
-.app.hold .rail button[aria-selected=true]:after{animation-play-state:paused}
-.app.stop .rail button[aria-selected=true]:after{transform:scaleX(1);opacity:.7}
-@keyframes bar{to{transform:scaleX(1)}}
-.panes{position:relative;min-height:392px}
-.pane{position:absolute;inset:0;padding:18px 20px;opacity:0;visibility:hidden;transition:opacity .15s,visibility 0s .15s}
-.pane.show{opacity:1;visibility:visible;transition:opacity .3s .15s}
-.pane h3{margin:0;font-size:15px;font-weight:600}
-.pane .ps{margin:2px 0 14px;font-size:12.5px;color:var(--faint)}
-.pane .tw{transition:opacity .5s,transform .5s,border-color .4s,color .4s,background .4s}
-.av{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:rgba(245,237,225,.12);font-size:11px;color:var(--paper);flex:none}
-.tag2{font-size:11.5px;padding:2px 9px;border-radius:999px;border:1px solid var(--line2);color:var(--mute);white-space:nowrap}
-.tag2.ok{border-color:rgba(127,217,154,.5);color:var(--ok)}
-.tag2.warn{border-color:rgba(255,138,122,.5);color:#FF8A7A}
-.tag2.lm{border-color:rgba(183,255,87,.55);color:var(--lime)}
-.bar2{height:6px;border-radius:6px;background:rgba(245,237,225,.1);overflow:hidden}
-.bar2 i{display:block;height:100%;width:0;border-radius:6px;background:var(--paper);transition:width 1.4s cubic-bezier(.2,.7,.2,1) .3s}
-.row2{display:flex;align-items:center;gap:10px;padding:9px 0;border-bottom:1px solid var(--line);font-size:13px}
+.w-top{display:flex;align-items:center;gap:12px;padding:12px 16px 8px;background:var(--color-app-band)}
+.w-top img{width:24px;height:24px}
+.w-pills{position:relative;display:flex;gap:2px;margin:0 auto;padding:4px;list-style:none;border:1px solid var(--color-line);border-radius:999px;background:var(--color-app-surface)}
+.w-pills li{position:relative;z-index:1;display:flex;align-items:center;gap:4px;height:28px;padding:0 8px;border-radius:999px;color:var(--color-paper);font-size:12px;font-weight:600;white-space:nowrap}
+.w-pills li b{display:none;font-weight:600}
+.w-pills li.on{color:var(--color-accent-ink)}
+.w-pills li.on b{display:inline}
+.w-pills .w-ind{position:absolute;padding:0;z-index:0;top:4px;bottom:4px;left:0;width:var(--w,0);transform:translateX(var(--x,0));border-radius:999px;background:var(--color-accent);transition:transform .38s var(--spring)}
+.w-ic{display:grid;place-items:center;width:28px;height:28px;border-radius:50%;border:1px solid var(--color-line);color:var(--color-paper)}
+.w-ic.on{background:var(--color-paper);color:var(--color-ink)}
+.w-band{padding:8px 20px 0;background:var(--color-app-band);color:var(--color-paper)}
+.w-band b{display:block;font-family:var(--font-display);font-size:24px;line-height:1.3;margin-bottom:8px}
+.w-tabs{display:flex;gap:4px;min-height:8px}
+.w-tabs span{position:relative;padding:8px 16px;border-radius:14px 14px 0 0;background:var(--color-app-tab);color:var(--color-faint);font-size:12px;font-weight:600}
+.w-tabs span.on{background:var(--color-app);color:var(--color-paper)}
+.w-tabs span.on:after{content:"";position:absolute;inset:0 0 auto;height:24px;border:1.5px solid var(--color-accent);border-bottom:0;border-radius:14px 14px 0 0;-webkit-mask-image:linear-gradient(var(--color-ink) 35%,transparent);mask-image:linear-gradient(var(--color-ink) 35%,transparent)}
+.panes{position:relative;min-height:340px}
+.pane{padding:16px 20px 20px}
+.js .pane{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .15s,visibility 0s .15s}
+.js .pane.show{opacity:1;visibility:visible;transition:opacity .3s .15s}
+.pane .pt{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+.pane .ps{margin:4px 0 16px;font-size:12.5px;color:var(--color-faint)}
+.av{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:50%;background:var(--color-wash-2);font-size:11px;color:var(--color-paper);flex:none}
+.tag2{font-size:11.5px;padding:2px 8px;border-radius:999px;border:1px solid var(--color-line-2);color:var(--color-mute);white-space:nowrap}
+.tag2.ok{border-color:var(--color-ok-line);color:var(--color-ok)}
+.tag2.warn{border-color:var(--color-bad-line);color:var(--color-bad)}
+.tag2.lm{border-color:var(--color-accent-line);color:var(--color-accent)}
+.bar2{height:6px;border-radius:6px;background:var(--color-wash-2);overflow:hidden}
+.bar2 i{display:block;height:100%;border-radius:6px;background:var(--color-paper);transform-origin:right;transform:scaleX(var(--k,0))}
+.js .bar2 i{transform:scaleX(0);transition:transform 1.4s var(--ease) .3s}
+.js .pane.act .bar2 i{transform:scaleX(var(--k,0))}
+.row2{display:flex;align-items:center;gap:12px;padding:8px 0;border-bottom:1px solid var(--color-line);font-size:13px}
 .row2:last-child{border-bottom:0}.row2 .gr{flex:1;min-width:0}
-.row2 small{color:var(--faint);font-size:11.5px}
-.mono2{font-family:ui-monospace,SFMono-Regular,Menlo,monospace;direction:ltr;unicode-bidi:isolate;font-size:12px}
-/* cycle */
-.track{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));position:relative;margin-top:6px}
-.track:before{content:"";position:absolute;top:13px;inset-inline:8%;height:2px;background:var(--line2)}
+.row2 small{color:var(--color-faint);font-size:11.5px}
+.mono2{font-family:var(--font-mono);direction:ltr;unicode-bidi:isolate;font-size:12px;font-variant-numeric:tabular-nums}
+.track{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));position:relative;margin-top:8px}
+.track:before{content:"";position:absolute;top:13px;inset-inline:8%;height:2px;background:var(--color-line-2)}
 .node{position:relative;text-align:center;font-size:12px}
-.node b{display:block;margin:0 auto 6px;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--line2);background:var(--ink2);transition:border-color .4s,background .4s,box-shadow .4s}
+.node b{display:block;margin:0 auto 8px;width:28px;height:28px;border-radius:50%;border:1.5px solid var(--color-line-2);background:var(--color-ink-2);transition:border-color .4s,background-color .4s,box-shadow .4s}
 .node span{display:block;font-weight:600;font-size:12.5px}
-.node small{display:block;color:var(--faint);font-size:11px;margin-top:1px}
-.node.done b{background:var(--ok);border-color:var(--ok)}
-.node.cur b{border-color:var(--lime);box-shadow:0 0 0 5px rgba(183,255,87,.14)}
-.node.mine small{color:var(--lime)}
-.hand{margin-top:20px;border:1px solid var(--line2);border-radius:14px;padding:12px 14px;display:grid;gap:6px;font-size:13px}
-.hand .ar{color:var(--faint)}
-/* kanban */
-.kb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
-.kc h5{margin:0 0 8px;font-size:12px;color:var(--faint);font-weight:500}
-.kcard{border:1px solid var(--line);border-radius:11px;padding:9px 10px;margin-bottom:8px;font-size:12.5px;background:rgba(11,21,16,.7)}
-.kcard .ft{display:flex;align-items:center;gap:6px;margin-top:7px}
+.node small{display:block;color:var(--color-faint);font-size:11px}
+.node.done b{background:var(--color-ok);border-color:var(--color-ok)}
+.node.cur b{border-color:var(--color-accent);box-shadow:0 0 0 5px var(--color-accent-soft)}
+.node.mine small{color:var(--color-paper)}
+.hand{margin-top:20px;border:1px solid var(--color-line-2);border-radius:14px;padding:12px 16px;display:grid;gap:4px;font-size:13px}
+.hand .ar{color:var(--color-faint)}
+.hand .hd{display:flex;align-items:center;gap:8px}.hand .hd small{margin-inline-start:auto}
+.kb{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;padding:8px;border-radius:16px}
+.kc{background:var(--color-app-tab);border-radius:14px;padding:8px}
+.kc .kh{margin:0 0 8px;font-size:12px;color:var(--color-faint);font-weight:500}
+.kcard{border:1px solid var(--color-line);border-radius:12px;padding:8px;margin-bottom:8px;font-size:12.5px;background:var(--color-app-surface);color:var(--color-paper)}
+.kcard .ft{display:flex;align-items:center;gap:8px;margin-top:8px}
 .kcard .ft .tag2{margin-inline-start:auto}
-.pane .mv-from{transition:opacity .4s .9s,transform .4s .9s}
-.pane.act .mv-from{opacity:0;transform:translateX(-14px)}
-.pane .mv-to{opacity:0;transform:translateX(14px);transition:opacity .45s 1.4s,transform .45s 1.4s}
-.pane.act .mv-to{opacity:1;transform:none}
-/* phases */
-.ph{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin-bottom:14px}
-.ph div{border:1px solid var(--line);border-radius:10px;padding:8px;font-size:12px;text-align:center;color:var(--mute)}
-.ph .d{border-color:rgba(127,217,154,.45);color:var(--ok)}
-.ph .c{border-color:rgba(183,255,87,.55);color:var(--paper)}
-.kv{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mute);margin:12px 0 6px}
-.kv b{color:var(--paper);font-weight:600}
-/* switches */
-.sw{width:34px;height:20px;border-radius:20px;background:rgba(245,237,225,.14);position:relative;flex:none;transition:background .4s .8s}
-.sw:after{content:"";position:absolute;top:3px;inset-inline-start:3px;width:14px;height:14px;border-radius:50%;background:var(--paper);transition:inset-inline-start .4s .8s}
-.pane.act .sw.on{background:var(--ok)}
-.pane.act .sw.on:after{inset-inline-start:17px}
-.pane .flip-a,.pane .flip-b{transition:opacity .35s 1.2s}
-.pane .flip-b{opacity:0}
-.pane.act .flip-a{opacity:0}.pane.act .flip-b{opacity:1}
-.flip{position:relative;display:inline-grid}
-.flip>*{grid-area:1/1}
-.pane .seq{opacity:0;transform:translateY(5px)}
-.pane.act .seq{opacity:1;transform:none}
-.pane.act .bar2 i{width:var(--w)}
+.js .pane .mv-from{transition:opacity .4s .9s,transform .4s .9s}
+.js .pane.act .mv-from{opacity:0;transform:translateX(-14px)}
+.js .pane .mv-to{opacity:0;transform:translateX(14px);transition:opacity .45s 1.4s,transform .45s 1.4s}
+.js .pane.act .mv-to{opacity:1;transform:none}
+.ph{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:16px}
+.ph div{border:1px solid var(--color-line);border-radius:10px;padding:8px;font-size:12px;text-align:center;color:var(--color-mute)}
+.ph .d{border-color:var(--color-ok-line);color:var(--color-ok)}
+.ph .c{border-color:var(--color-accent-line);color:var(--color-paper)}
+.kv{display:flex;justify-content:space-between;font-size:12.5px;color:var(--color-mute);margin:12px 0 8px}
+.kv b{color:var(--color-paper);font-weight:600}
+.sw{width:34px;height:20px;border-radius:20px;background:var(--color-wash-2);position:relative;flex:none}
+.sw:after{content:"";position:absolute;top:3px;right:3px;width:14px;height:14px;border-radius:50%;background:var(--color-paper)}
+.sw.on{background:var(--color-ok)}.sw.on:after{transform:translateX(-14px)}
+.js .sw{transition:background-color .4s .8s}.js .sw:after{transition:transform .4s .8s}
+.js .pane:not(.act) .sw.on{background:var(--color-wash-2)}.js .pane:not(.act) .sw.on:after{transform:none}
+.flip{position:relative;display:inline-grid}.flip>*{grid-area:1/1}
+.flip-a{opacity:0}
+.js .flip-a{opacity:1}.js .flip-b{opacity:0}
+.js .pane .flip-a,.js .pane .flip-b{transition:opacity .35s 1.2s}
+.js .pane.act .flip-a{opacity:0}.js .pane.act .flip-b{opacity:1}
+.js .pane .seq{opacity:0;transform:translateY(5px);transition:opacity .5s,transform .5s}
+.js .pane.act .seq{opacity:1;transform:none}
+/* the tour under the window: the accessible tabs */
+.tour{display:flex;flex-wrap:wrap;gap:4px 16px;margin-top:20px;padding:0 4px}
+.tour button{position:relative;font:inherit;font-size:13.5px;color:var(--color-faint);background:none;border:0;padding:8px 0;min-height:44px;cursor:pointer;transition:color .2s}
+.tour button:hover{color:var(--color-paper)}
+.tour button[aria-selected=true]{color:var(--color-paper)}
+.tour button:after{content:"";position:absolute;inset-inline:0;bottom:6px;height:2px;border-radius:2px;background:var(--color-paper);transform-origin:right;transform:scaleX(0)}
+.tour button[aria-selected=true]:after{transform:scaleX(.25)}
+.tour.run button[aria-selected=true]:after{animation:bar var(--dur,5s) linear forwards}
+.tour.hold button[aria-selected=true]:after{animation-play-state:paused}
+.tour.stop button[aria-selected=true]:after{transform:scaleX(1)}
+@keyframes bar{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+/* the machine: sand, the one light section */
+.flow{background:var(--color-sand);color:var(--color-on-sand);padding:96px 0}
+.flow .head{max-width:680px}
+.flow h2{font-size:clamp(32px,3.8vw,48px);line-height:1.2;margin:0 0 16px}
+.flow .head p{color:var(--color-on-sand-mute);font-size:17px;margin:0}
+.flow .stagebox{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,4fr);gap:48px;align-items:center;margin-top:48px}
+.machine{min-width:0}
+.machine svg{display:block;width:100%;height:auto}
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:4px;counter-reset:s}
+.steps li{position:relative;padding:16px 20px;border-radius:16px;border:1px solid transparent;transition:background-color .35s,border-color .35s}
+.steps li b{display:block;font-size:17px;font-weight:600}
+.steps li p{margin:4px 0 0;color:var(--color-on-sand-mute);font-size:15px}
+.steps li small{display:block;font-size:13px;color:var(--color-on-sand-mute)}
+.steps li.on{background:var(--color-sand-2);border-color:var(--color-sand-line)}
+.flow .foot{margin:40px 0 0;font-size:15px;color:var(--color-on-sand-mute);max-width:60ch}
 /* sections */
-section.band{padding:96px 0;border-top:1px solid var(--line)}
-.eyebrow{font-size:13px;color:var(--lime);letter-spacing:0;margin:0 0 10px}
-.band h2{font-size:clamp(30px,3.6vw,46px);line-height:1.2;margin:0 0 14px;max-width:22ch}
-.band p.sub{color:var(--mute);font-size:17px;max-width:56ch;margin:0}
-.reveal{opacity:0;filter:blur(6px);transform:translateY(18px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),filter .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
-.reveal.in{opacity:1;filter:none;transform:none}
-.cols{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:44px}
-.card{border:1px solid var(--line);border-radius:18px;padding:24px;background:var(--ink2)}
-.card h3{margin:0 0 6px;font-size:19px}
-.card p{margin:0;color:var(--mute);font-size:14.5px}
-.card ul{margin:16px 0 0;padding:0;list-style:none;display:grid;gap:9px;font-size:14px}
-.card li{display:flex;gap:10px;align-items:flex-start}
-.card li:before{content:"";flex:none;width:6px;height:6px;margin-top:9px;border-radius:2px;background:var(--paper);opacity:.5}
-.card .tag{display:inline-block;font-size:12px;color:var(--faint);margin-bottom:14px}
+section.band{padding:96px 0;border-top:1px solid var(--color-line)}
+.band h2{font-size:clamp(30px,3.6vw,46px);line-height:1.2;margin:0 0 16px;max-width:22ch}
+.band p.sub{color:var(--color-mute);font-size:17px;max-width:56ch;margin:0}
+.js .reveal{opacity:0;transform:translateY(16px);transition:opacity .8s var(--ease),transform .8s var(--ease)}
+.js .reveal.in{opacity:1;transform:none}
+/* departments: rows, not cards */
+.depts{margin-top:48px;border-top:1px solid var(--color-line)}
+.dept{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,5fr);gap:48px;padding:32px 0;border-bottom:1px solid var(--color-line)}
+.dept h3{margin:0 0 8px;font-size:24px;font-family:var(--font-display);font-weight:800;line-height:1.3}
+.dept p{margin:0;color:var(--color-mute);font-size:15px;max-width:40ch}
+.dept ul{margin:0;padding:0;list-style:none;display:grid;gap:12px;font-size:15px}
+.dept li{display:flex;gap:12px;align-items:flex-start}
+.dept li:before{content:"";flex:none;width:6px;height:6px;margin-top:8px;border-radius:2px;background:var(--color-paper);opacity:.5}
 /* mail */
 .split{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:center}
-.mail{border:1px solid var(--line2);border-radius:18px;background:var(--ink2);overflow:hidden}
-.mail .addr{display:flex;align-items:center;gap:10px;padding:14px 18px;border-bottom:1px dashed var(--line2);font-size:13px;color:var(--mute)}
-.mail .addr .mono{color:var(--paper);font-size:13px}
-.mrow{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:14px 18px;border-bottom:1px solid var(--line);font-size:14px}
+.mail{border:1px solid var(--color-line-2);border-radius:20px;background:var(--color-ink-2);overflow:hidden}
+.mail .addr{display:flex;align-items:center;gap:12px;padding:16px 20px;border-bottom:1px dashed var(--color-line-2);font-size:13px;color:var(--color-mute)}
+.mail .addr .mono{color:var(--color-paper);font-size:13px}
+.mrow{display:grid;grid-template-columns:1fr auto;gap:4px 12px;padding:16px 20px;border-bottom:1px solid var(--color-line);font-size:14px}
 .mrow:last-child{border-bottom:0}
-.mrow b{font-weight:600}.mrow small{color:var(--faint);font-size:12px;grid-column:1}
-.pill{align-self:start;font-size:12px;padding:3px 10px;border-radius:999px;border:1px solid var(--line2);color:var(--mute);white-space:nowrap}
-.pill.lk{border-color:rgba(127,217,154,.5);color:var(--ok)}
-/* gauges */
-.gauges{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:44px}
-.g{border:1px solid var(--line);border-radius:18px;padding:20px;background:var(--ink2);text-align:center}
-.g h3{margin:0;font-size:14px;font-weight:600;text-align:start}
-.g svg{width:100%;max-width:210px;height:auto;margin-top:6px}
-.g path{fill:none;stroke-width:13;stroke-linecap:round}
-.g .tr{stroke:rgba(245,237,225,.1)}
-.g .fl{stroke:var(--paper);stroke-dasharray:0 999;transition:stroke-dasharray 1.6s cubic-bezier(.2,.7,.2,1)}
-.g.bad .fl{stroke:#FF8A7A}
-.g .num{margin:-40px 0 0;font-size:30px;font-weight:600;direction:ltr}
-.g .num span{font-size:15px;color:var(--faint)}
-.g small{display:block;color:var(--faint);font-size:12.5px;margin-top:6px}
+.mrow b{font-weight:600}.mrow small{color:var(--color-faint);font-size:12px;grid-column:1}
+.pill{align-self:start;font-size:12px;padding:4px 12px;border-radius:999px;border:1px solid var(--color-line-2);color:var(--color-mute);white-space:nowrap}
+.pill.lk{border-color:var(--color-ok-line);color:var(--color-ok)}
+/* finance: one big dial, two figures beside it */
+.fin{display:grid;grid-template-columns:minmax(0,6fr) minmax(0,5fr);gap:48px;align-items:center;margin-top:48px}
+.g{text-align:center}
+.g svg{width:100%;max-width:420px;height:auto}
+.g path{fill:none;stroke-width:12;stroke-linecap:round}
+.g .tr{stroke:var(--color-wash-2)}
+.g .fl{stroke:var(--color-paper);stroke-dasharray:var(--v,0) 100}
+.js .g .fl{stroke-dasharray:0 100;transition:stroke-dasharray 1.6s var(--ease)}
+.js .g.in .fl{stroke-dasharray:var(--v,0) 100}
+.g .num{margin:-72px 0 0;font-size:56px;font-weight:600;direction:ltr;font-variant-numeric:tabular-nums;line-height:1.1}
+.g .num span{font-size:24px;color:var(--color-faint);font-variant-numeric:tabular-nums}
+.g h3{margin:8px 0 0;font-size:16px;font-weight:600}
+.figs{display:grid;gap:0;border-top:1px solid var(--color-line)}
+.figs div{display:flex;align-items:baseline;justify-content:space-between;gap:16px;padding:24px 0;border-bottom:1px solid var(--color-line)}
+.figs b{font-size:16px;font-weight:600}
+.figs .n{font-size:40px;font-weight:600;direction:ltr;font-variant-numeric:tabular-nums}
+.figs .n.bad{color:var(--color-bad)}
+.figs .n span{font-size:20px;color:var(--color-faint)}
+.fin .ex{margin:16px 0 0;font-size:13px;color:var(--color-faint)}
 /* trust */
-.facts{display:grid;grid-template-columns:repeat(2,1fr);gap:0;margin-top:40px;border-top:1px solid var(--line)}
-.fact{padding:22px 0;border-bottom:1px solid var(--line);display:grid;grid-template-columns:150px 1fr;gap:18px}
-.fact:nth-child(odd){padding-inline-end:32px;border-inline-end:1px solid var(--line)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));margin-top:40px;border-top:1px solid var(--color-line)}
+.fact{padding:24px 0;border-bottom:1px solid var(--color-line);display:grid;grid-template-columns:148px 1fr;gap:20px}
+.fact:nth-child(odd){padding-inline-end:32px;border-inline-end:1px solid var(--color-line)}
 .fact:nth-child(even){padding-inline-start:32px}
 .fact b{font-size:15px}
-.fact p{margin:0;color:var(--mute);font-size:14.5px}
+.fact p{margin:0;color:var(--color-mute);font-size:14.5px}
+/* faq */
+.qa{margin-top:36px;border-top:1px solid var(--color-line);max-width:820px}
+.qa details{border-bottom:1px solid var(--color-line)}
+.qa summary{cursor:pointer;list-style:none;padding:20px 0;font-weight:600;font-size:17px;display:flex;justify-content:space-between;gap:16px;min-height:44px}
+.qa summary::-webkit-details-marker{display:none}
+.qa summary:after{content:"+";color:var(--color-mute);font-size:24px;line-height:1;transition:transform .24s var(--ease)}
+.qa details[open] summary:after{transform:rotate(45deg)}
+.qa p{margin:0 0 20px;color:var(--color-mute);max-width:64ch}
 /* trial */
-.trial{position:relative;border:1px solid var(--line2);border-radius:26px;padding:56px;overflow:hidden;background:var(--ink2)}
+.trial{position:relative;border:1px solid var(--color-line-2);border-radius:28px;padding:56px;overflow:hidden;background:var(--color-ink-2)}
 .trial:after{content:"";position:absolute;inset-inline-end:-60px;bottom:-80px;width:360px;height:360px;background:url(assets/funjan/contour-on-dark.svg) center/contain no-repeat;opacity:.35;pointer-events:none}
 .trial h2{max-width:18ch}
-.trial ul{list-style:none;padding:0;margin:26px 0 30px;display:flex;flex-wrap:wrap;gap:10px 22px;color:var(--mute);font-size:15px}
-.trial li:before{content:"— ";color:var(--faint)}
-footer{padding:40px 0 56px;color:var(--faint);font-size:13.5px}
-footer .wrap{display:flex;flex-wrap:wrap;gap:18px 28px;align-items:center}
-footer a{text-decoration:none}footer a:hover{color:var(--paper)}
+.trial ul{list-style:none;padding:0;margin:24px 0 32px;display:flex;flex-wrap:wrap;gap:12px 24px;color:var(--color-mute);font-size:15px}
+.trial li{display:flex;align-items:center;gap:8px}
+.trial li:before{content:"";width:12px;height:1.5px;background:var(--color-faint)}
+.trial .btn.go{background:var(--color-accent);border-color:var(--color-accent);color:var(--color-accent-ink)}
+.trial .btn.go:hover{background:var(--color-paper);border-color:var(--color-paper)}
+footer{padding:40px 0 56px;color:var(--color-faint);font-size:13.5px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:16px 28px;align-items:center}
+footer a{text-decoration:none}footer a:hover{color:var(--color-paper)}
 @media (max-width:960px){
- .hero .grid{grid-template-columns:1fr}
+ .hero .grid,.split,.fin,.flow .stagebox,.dept{grid-template-columns:minmax(0,1fr)}
+ .dept{gap:16px}
  .win{transform:none}
- .cols,.gauges{grid-template-columns:1fr}
- .split{grid-template-columns:1fr}
- .facts{grid-template-columns:1fr}
+ .facts{grid-template-columns:minmax(0,1fr)}
  .fact:nth-child(odd){padding-inline-end:0;border-inline-end:0}.fact:nth-child(even){padding-inline-start:0}
  nav .links,nav .status{display:none}
 }
 @media (max-width:560px){
- .chip{height:auto;padding:6px 12px;line-height:1.5}
- .hero h1{font-size:36px}
+ .hero{padding-top:40px}
+ .hero h1{font-size:40px}
+ .w-pills li{padding:0 4px}
+ .w-top .w-ic{display:none}
+ .kb{gap:4px;padding:0}.kc{padding:4px}.kcard{font-size:11.5px;padding:8px}
  .kcard .ft{flex-wrap:wrap}.kcard .ft .tag2{margin-inline-start:0}
- .app{grid-template-columns:1fr}
- .rail{flex-direction:row;overflow-x:auto;border-inline-end:0;border-bottom:1px solid var(--line);scroll-snap-type:x proximity}
- .rail button{flex:none;white-space:nowrap;scroll-snap-align:start}
- .panes{min-height:430px}
- .pane{padding:16px 14px}
+ .panes{min-height:400px}
+ .pane{padding:16px}
  .node span{font-size:11.5px}.node small{font-size:10.5px}
- .kb{grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.kcard{font-size:11.5px;padding:8px}
- .trial{padding:32px 22px}
- .fact{grid-template-columns:1fr;gap:4px}
+ .trial{padding:32px 24px}
+ .fact{grid-template-columns:minmax(0,1fr);gap:4px}
+ .flow{padding:64px 0}
 }
 @media (prefers-reduced-motion:reduce){
  html{scroll-behavior:auto}
- .win,.reveal,.g .fl,.pane,.pane *{transition:none!important;animation:none!important}
- .reveal{opacity:1;filter:none;transform:none}
+ *,*:before,*:after{transition:none!important;animation:none!important}
+ .win{transform:none}
+ .js .reveal{opacity:1;transform:none}
 }
 </style>
 </head>
@@ -214,9 +277,9 @@ footer a{text-decoration:none}footer a:hover{color:var(--paper)}
 <header>
  <div class="wrap">
   <nav aria-label="الرئيسية">
-   <a href="./" aria-label="فنجان — الرئيسية" style="display:flex"><img src="assets/funjan/lockup-on-dark.svg" alt="فنجان Funjan.ai" style="height:36px;display:block"></a>
+   <a href="./" aria-label="فنجان، الصفحة الرئيسية" style="display:flex"><img src="assets/funjan/lockup-on-dark.svg" alt="فنجان Funjan.ai" style="height:36px;display:block"></a>
    <div class="links"><a href="#flow">كيف يمشي الشغل</a><a href="#teams">الأقسام</a><a href="#mail">البريد</a><a href="#trust">الخصوصية</a><a href="#faq">أسئلة</a></div>
-   <span class="status"><span class="dot"></span>مجاني في المرحلة التجريبية</span>
+   <span class="status">مجاني في المرحلة التجريبية</span>
    <a class="btn" href="https://app.funjan.ai/">ادخل</a>
   </nav>
  </div>
@@ -226,32 +289,36 @@ footer a{text-decoration:none}footer a:hover{color:var(--paper)}
 <section class="hero">
  <div class="wrap grid">
   <div>
-   <span class="chip"><span class="dot"></span>دورة العمل · المهام · المشاريع · المبيعات · المالية · الفريق</span>
-   <h1 class="disp">كل قسم يسلّم<br>للي بعده،<br><em>ولا خطوة تضيع.</em></h1>
-   <p class="lead">المهام والمشاريع والصفقات والعقود والفواتير بمكان واحد. وكل واحد يوصله تنبيه لما يجي دوره: اعتماد عرض، أو مراجعة عقد، أو مهمة جديدة.</p>
+   <h1 class="disp">كل قسم يسلّم للي بعده<span>ولا خطوة تضيع.</span></h1>
+   <p class="lead">المهام والمشاريع والصفقات والعقود والفواتير بمكان واحد. وكل واحد يوصله تنبيه لما يجي دوره.</p>
    <div class="ctas">
     <a class="btn go" href="https://app.funjan.ai/">ابدأ مجانًا</a>
     <a class="btn" href="#flow">شوف كيف يمشي</a>
    </div>
-   <p class="note">بدون بطاقة · سجّل بحساب قوقل أو مايكروسوفت</p>
+   <p class="note">بدون بطاقة. الدخول بحساب قوقل أو مايكروسوفت.</p>
   </div>
 
-  <div class="stage" id="flow">
-   <div class="win">
-    <div class="win-h"><b>شركة الواحة للتسويق</b><span class="sp">مثال توضيحي</span></div>
-    <div class="app" id="app">
-     <div class="rail" role="tablist" aria-label="أقسام فنجان" aria-orientation="vertical">
-      <button role="tab" id="t0" aria-controls="p0" aria-selected="true" tabindex="0">دورة العمل</button>
-      <button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1">المهام</button>
-      <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">المشاريع</button>
-      <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">المبيعات</button>
-      <button role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1">المالية</button>
-      <button role="tab" id="t5" aria-controls="p5" aria-selected="false" tabindex="-1">الفريق والصلاحيات</button>
-      <button role="tab" id="t6" aria-controls="p6" aria-selected="false" tabindex="-1">الذكاء الاصطناعي</button>
+  <div>
+   <div class="stage">
+    <div class="win" id="app">
+     <div class="w-top" aria-hidden="true">
+      <img src="assets/funjan/mark-on-dark.svg" alt="">
+      <ul class="w-pills" id="pills">
+       <li class="w-ind" id="ind"></li>
+       <li data-p="home"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M3 11.5 12 4l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><b>الرئيسية</b></li>
+       <li data-p="tasks" class="on"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 5h4v14H4zM10 5h4v9h-4zM16 5h4v12h-4z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><b>المهام</b></li>
+       <li data-p="projects"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M3 7h7l2 2h9v10H3zM3 7V5h6l2 2" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><b>المشاريع</b></li>
+       <li data-p="sales"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M3 17l6-6 4 4 8-8M15 7h6v6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg><b>المبيعات</b></li>
+       <li data-p="finance"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M4 6h16v12H4zM4 10h16M8 15h3" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg><b>المالية</b></li>
+       <li data-p="team"><svg viewBox="0 0 24 24" width="16" height="16"><path d="M8 11a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm8 0a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM2 20c0-3 2.7-5 6-5s6 2 6 5m2-5c3 0 6 1.6 6 5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg><b>الفريق</b></li>
+      </ul>
+      <span class="w-ic" data-p="prefs"><svg viewBox="0 0 24 24" width="15" height="15"><path d="M12 15.5a3.5 3.5 0 1 0 0-7 3.5 3.5 0 0 0 0 7zm8-3.5 2-1.5-2-3.5-2.4.8-1.6-1L15.5 4h-7L8 6.8l-1.6 1L4 7 2 10.5 4 12l-2 1.5L4 17l2.4-.8 1.6 1 .5 2.8h7l.5-2.8 1.6-1 2.4.8 2-3.5z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+      <span class="w-ic"><svg viewBox="0 0 24 24" width="15" height="15"><path d="M6 16V11a6 6 0 0 1 12 0v5l2 2H4zM10 20a2 2 0 0 0 4 0" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
      </div>
+     <div class="w-band" aria-hidden="true"><b id="wtitle">المهام</b><div class="w-tabs" id="wtabs"><span>المهام</span><span class="on">دورة العمل</span></div></div>
      <div class="panes">
-      <section class="pane" role="tabpanel" id="p0" aria-labelledby="t0" tabindex="0">
-       <h3>دورة العمل</h3><p class="ps">مراحل شركتكم، وكل مرحلة عند قسمها، ووش تسلّم للي بعدها.</p>
+      <section class="pane show" role="tabpanel" id="p0" aria-labelledby="t0" tabindex="0">
+       <p class="pt">دورة العمل</p><p class="ps">مراحل شركتكم، وكل مرحلة عند قسمها، ووش تسلّم للي بعدها.</p>
        <div class="track" id="track">
         <div class="node"><b></b><span>جذب الطلبات</span><small>التسويق</small></div>
         <div class="node"><b></b><span>البريف</span><small>المبيعات</small></div>
@@ -260,86 +327,113 @@ footer a{text-decoration:none}footer a:hover{color:var(--paper)}
         <div class="node"><b></b><span>التسليم</span><small>العمليات</small></div>
         <div class="node mine"><b></b><span>التحصيل</span><small>المالية</small></div>
        </div>
-       <div class="hand tw seq" style="transition-delay:1.6s">
-        <div style="display:flex;align-items:center;gap:8px"><span class="tag2 lm">دورك هنا · المالية</span><small class="ar" style="margin-inline-start:auto">تنبيه · قبل دقيقة</small></div>
+       <div class="hand seq" style="transition-delay:1.6s">
+        <div class="hd"><span class="tag2 lm">دورك هنا: المالية</span><small class="ar">تنبيه، قبل دقيقة</small></div>
         <b style="font-weight:600">عقد حملة الواحة جاهز لمراجعتكم</b>
-        <span style="color:var(--mute)">المبيعات جهّزت العقد من نموذجكم، وما يصير ساري إلا بتأكيدكم.</span>
+        <span style="color:var(--color-mute)">المبيعات جهّزت العقد من نموذجكم، وما يصير ساري إلا بتأكيدكم.</span>
        </div>
       </section>
       <section class="pane" role="tabpanel" id="p1" aria-labelledby="t1" tabindex="0">
-       <h3>المهام</h3><p class="ps">كل مهمة لها مسؤول وموعد.</p>
+       <p class="pt">المهام</p><p class="ps">كل مهمة لها مسؤول وموعد.</p>
        <div class="kb">
-        <div class="kc"><h5>جديدة</h5>
+        <div class="kc"><p class="kh">جديدة</p>
          <div class="kcard">صور المنتج للإعلان<div class="ft"><span class="av">ن</span><span class="tag2">الأحد</span></div></div>
          <div class="kcard">جدول منشورات يناير<div class="ft"><span class="av">ر</span><span class="tag2">بعد 5 أيام</span></div></div></div>
-        <div class="kc"><h5>قيد العمل</h5>
+        <div class="kc"><p class="kh">قيد العمل</p>
          <div class="kcard">بوستر الإطلاق<div class="ft"><span class="av">ن</span><span class="tag2 lm">موعدها بكرة</span></div></div>
          <div class="kcard mv-from">مراجعة عرض السدرة<div class="ft"><span class="av">س</span><span class="tag2">اليوم</span></div></div></div>
-        <div class="kc"><h5>منجزة</h5>
+        <div class="kc"><p class="kh">منجزة</p>
          <div class="kcard mv-to">مراجعة عرض السدرة<div class="ft"><span class="av">س</span><span class="tag2 ok">تمت</span></div></div>
          <div class="kcard" style="opacity:.6">تصوير الفيديو الأول<div class="ft"><span class="av">ف</span><span class="tag2 ok">تمت</span></div></div></div>
        </div>
       </section>
       <section class="pane" role="tabpanel" id="p2" aria-labelledby="t2" tabindex="0">
-       <h3>إطلاق منتج · مقهى السدرة</h3><p class="ps">مشروع بمراحله وفريقه وميزانيته.</p>
+       <p class="pt">إطلاق منتج، مقهى السدرة</p><p class="ps">مشروع بمراحله وفريقه وميزانيته.</p>
        <div class="ph"><div class="d">تخطيط ✓</div><div class="c">إنتاج</div><div>مراجعة</div><div>تسليم</div></div>
        <div class="row2"><span class="tag2 lm">بوابة</span><span class="gr">اعتماد المسودة الثانية قبل المراجعة</span><span class="flip"><span class="tag2 flip-a">بانتظار</span><span class="tag2 ok flip-b">مستوفاة ✓</span></span></div>
-       <div class="kv"><span>الإنجاز</span><b class="mono2">58%</b></div><div class="bar2"><i style="--w:58%"></i></div>
-       <div class="kv"><span>الميزانية</span><b><span class="mono2">18,600 / 42,000 SAR</span></b></div><div class="bar2"><i style="--w:44%"></i></div>
-       <div style="display:flex;gap:6px;margin-top:16px;align-items:center"><span class="av">ن</span><span class="av">ف</span><span class="av">ر</span><small style="color:var(--faint);margin-inline-start:6px">فريق المشروع</small></div>
+       <div class="kv"><span>الإنجاز</span><b class="mono2">58%</b></div><div class="bar2"><i style="--k:.58"></i></div>
+       <div class="kv"><span>الميزانية</span><b><span class="mono2">18,600 / 42,000 SAR</span></b></div><div class="bar2"><i style="--k:.44"></i></div>
+       <div style="display:flex;gap:8px;margin-top:16px;align-items:center"><span class="av">ن</span><span class="av">ف</span><span class="av">ر</span><small style="color:var(--color-faint);margin-inline-start:4px">فريق المشروع</small></div>
       </section>
       <section class="pane" role="tabpanel" id="p3" aria-labelledby="t3" tabindex="0">
-       <h3>المبيعات</h3><p class="ps">الصفقة تمشي بمراحلها، والعرض ما يطلع قبل اعتماده.</p>
+       <p class="pt">المبيعات</p><p class="ps">الصفقة تمشي بمراحلها، والعرض ما يطلع قبل اعتماده.</p>
        <div class="row2"><span class="av">ج</span><span class="gr">جمعية بيئة<br><small>أول تواصل</small></span><span class="mono2">12,000 SAR</span></div>
        <div class="row2"><span class="av">ح</span><span class="gr">عرض حملة الواحة<br><small>عرض سعر</small></span><span class="flip"><span class="tag2 flip-a">بانتظار الاعتماد</span><span class="tag2 ok flip-b">معتمد ✓</span></span></div>
-       <div class="row2"><span class="av">م</span><span class="gr">مقهى السدرة<br><small>ربحت · العقد ساري</small></span><span class="mono2">42,000 SAR</span></div>
-       <div class="hand tw seq" style="transition-delay:2s;margin-top:14px"><small class="ar">ملف الجهة</small><span>السجل التجاري والرقم الضريبي والعنوان ومين يوقّع، بمكان واحد. تعبّيه المالية، ومستنداته بدرايف الشركة.</span></div>
+       <div class="row2"><span class="av">م</span><span class="gr">مقهى السدرة<br><small>ربحت، والعقد ساري</small></span><span class="mono2">42,000 SAR</span></div>
+       <div class="hand seq" style="transition-delay:2s;margin-top:16px"><small class="ar">ملف الجهة</small><span>السجل التجاري والرقم الضريبي والعنوان ومين يوقّع، بمكان واحد. تعبّيه المالية، ومستنداته بدرايف الشركة.</span></div>
       </section>
       <section class="pane" role="tabpanel" id="p4" aria-labelledby="t4" tabindex="0">
-       <h3>المالية</h3><p class="ps">الفواتير من دفعات العقد، والتحصيل قدامكم.</p>
+       <p class="pt">المالية</p><p class="ps">الفواتير من دفعات العقد، والتحصيل قدامكم.</p>
        <div class="row2"><span class="mono2">INV-0041</span><span class="gr">مقهى السدرة</span><span class="tag2 ok">مدفوعة</span></div>
        <div class="row2"><span class="mono2">INV-0042</span><span class="gr">حملة الواحة</span><span class="tag2">بعد 5 أيام</span></div>
        <div class="row2"><span class="mono2">INV-0038</span><span class="gr">جمعية بيئة</span><span class="tag2 warn">متأخرة 12 يوم</span></div>
-       <div class="kv"><span>نسبة التحصيل هالشهر</span><b class="mono2">78%</b></div><div class="bar2"><i style="--w:78%"></i></div>
-       <p style="margin:12px 0 0;font-size:12.5px;color:var(--mute)">للمتابعة الداخلية، مو فواتير ضريبية.</p>
+       <div class="kv"><span>نسبة التحصيل هالشهر</span><b class="mono2">78%</b></div><div class="bar2"><i style="--k:.78"></i></div>
+       <p style="margin:12px 0 0;font-size:12.5px;color:var(--color-mute)">للمتابعة الداخلية، مو فواتير ضريبية.</p>
       </section>
       <section class="pane" role="tabpanel" id="p5" aria-labelledby="t5" tabindex="0">
-       <h3>الفريق والصلاحيات</h3><p class="ps">كل واحد يشوف اللي يخصه.</p>
-       <div class="row2" style="color:var(--faint);font-size:11.5px;padding-top:0"><span class="gr">العضو</span><span style="width:84px">الدور</span><span>المالية</span></div>
+       <p class="pt">الفريق والصلاحيات</p><p class="ps">كل واحد يشوف اللي يخصه.</p>
+       <div class="row2" style="color:var(--color-faint);font-size:11.5px;padding-top:0"><span class="gr">العضو</span><span style="width:84px">الدور</span><span>المالية</span></div>
        <div class="row2"><span class="av">س</span><span class="gr">سارة</span><span class="tag2" style="width:84px;text-align:center">مالك</span><small style="width:34px;text-align:center">دائمًا</small></div>
        <div class="row2"><span class="av">ف</span><span class="gr">فهد</span><span class="tag2" style="width:84px;text-align:center">مدير عام</span><small style="width:34px;text-align:center">دائمًا</small></div>
        <div class="row2"><span class="av">ن</span><span class="gr">نورة</span><span class="tag2" style="width:84px;text-align:center">موظف</span><span class="sw on"></span></div>
        <div class="row2"><span class="av">ر</span><span class="gr">ريم</span><span class="tag2" style="width:84px;text-align:center">قراءة فقط</span><span class="sw"></span></div>
       </section>
       <section class="pane" role="tabpanel" id="p6" aria-labelledby="t6" tabindex="0">
-       <h3>الذكاء الاصطناعي</h3><p class="ps">اختياري ومقفول من البداية.</p>
-       <div class="row2"><span class="gr">الذكاء الاصطناعي للشركة</span><span class="flip"><small class="flip-a">مقفول</small><small class="flip-b" style="color:var(--ok)">مفعّل بطلب المالك</small></span></div>
-       <div class="hand tw seq" style="transition-delay:1.7s;margin-top:12px">
-        <small class="ar">رتّبها لي بالذكاء الاصطناعي · استيراد العملاء</small>
-        <div style="display:grid;grid-template-columns:auto auto 1fr;gap:4px 10px;align-items:center;font-size:12.5px"><span class="mono2">Client</span><span class="ar">←</span><span>اسم العميل</span><span class="mono2">Mobile</span><span class="ar">←</span><span>الجوال</span><span class="mono2">VAT</span><span class="ar">←</span><span>الرقم الضريبي</span></div>
+       <p class="pt">الذكاء الاصطناعي</p><p class="ps">اختياري ومقفول من البداية.</p>
+       <div class="row2"><span class="gr">الذكاء الاصطناعي للشركة</span><span class="flip"><small class="flip-a">مقفول</small><small class="flip-b" style="color:var(--color-ok)">مفعّل بطلب المالك</small></span></div>
+       <div class="hand seq" style="transition-delay:1.7s;margin-top:12px">
+        <small class="ar">رتّبها لي بالذكاء الاصطناعي، في استيراد العملاء</small>
+        <div style="display:grid;grid-template-columns:auto auto 1fr;gap:4px 12px;align-items:center;font-size:12.5px"><span class="mono2">Client</span><span class="ar">←</span><span>اسم العميل</span><span class="mono2">Mobile</span><span class="ar">←</span><span>الجوال</span><span class="mono2">VAT</span><span class="ar">←</span><span>الرقم الضريبي</span></div>
         <small class="ar">يرسل عناوين الأعمدة وشكل القيم بس، مو بيانات الصفوف.</small>
        </div>
-       <div class="kv"><span>الحد الشهري</span><b class="mono2">30%</b></div><div class="bar2"><i style="--w:30%"></i></div>
+       <div class="kv"><span>الحد الشهري</span><b class="mono2">30%</b></div><div class="bar2"><i style="--k:.3"></i></div>
       </section>
      </div>
     </div>
+   </div>
+   <div class="tour" id="tour" role="tablist" aria-label="جولة في فنجان، مثال توضيحي لشركة الواحة للتسويق">
+    <button role="tab" id="t0" aria-controls="p0" aria-selected="true" tabindex="0">دورة العمل</button>
+    <button role="tab" id="t1" aria-controls="p1" aria-selected="false" tabindex="-1">المهام</button>
+    <button role="tab" id="t2" aria-controls="p2" aria-selected="false" tabindex="-1">المشاريع</button>
+    <button role="tab" id="t3" aria-controls="p3" aria-selected="false" tabindex="-1">المبيعات</button>
+    <button role="tab" id="t4" aria-controls="p4" aria-selected="false" tabindex="-1">المالية</button>
+    <button role="tab" id="t5" aria-controls="p5" aria-selected="false" tabindex="-1">الفريق والصلاحيات</button>
+    <button role="tab" id="t6" aria-controls="p6" aria-selected="false" tabindex="-1">الذكاء الاصطناعي</button>
    </div>
   </div>
  </div>
 </section>
 
+<section class="flow" id="flow">
+ <div class="wrap">
+  <div class="head">
+   <h2 class="disp">الشغل يمشي من قسم لقسم، وكل قسم يختم على دوره.</h2>
+   <p>هذي دورة عمل شركة خدمات بأربع محطات. في فنجان ترتّبون محطاتكم على حسب شغلكم.</p>
+  </div>
+  <div class="stagebox">
+   <div class="machine" id="machine"><!--MACHINE--></div>
+   <ol class="steps" id="steps">
+    <li class="on" data-i="0"><small>المحطة 1</small><b>التسويق يجيب الطلب</b><p>والمبيعات تسجّله صفقة باسم العميل.</p></li>
+    <li data-i="1"><small>المحطة 2</small><b>المبيعات تجهّز العرض</b><p>وما يطلع للعميل قبل اعتماده. ولما يوافق، العقد يتعبّى من نموذجكم.</p></li>
+    <li data-i="2"><small>المحطة 3</small><b>العمليات تنفّذ</b><p>المشروع بمراحله وفريقه، وكل مهمة لها مسؤول وموعد.</p></li>
+    <li data-i="3"><small>المحطة 4</small><b>المالية تحصّل</b><p>الفواتير من دفعات العقد، والمتأخر قدامها.</p></li>
+   </ol>
+  </div>
+  <p class="foot">ولما يجي دور قسم، يوصله تنبيه. فما أحد يسأل «وين وصل الشغل؟»</p>
+ </div>
+</section>
+
 <section class="band" id="teams">
  <div class="wrap">
-  <p class="eyebrow reveal">كل قسم بمكانه</p>
   <h2 class="disp reveal">كل واحد يشوف شغله، والإدارة تشوف الصورة كاملة.</h2>
   <p class="sub reveal">صلاحيات تعرّف دور كل واحد. المشروع يظهر لفريقه، والمالية للمالية، والمالك يقرر.</p>
-  <div class="cols">
-   <article class="card reveal"><span class="tag">المهام والمشاريع</span><h3>شغل كل يوم، من البداية للتسليم</h3><p>كل مهمة لها مسؤول وموعد، وكل مشروع بمراحله وفريقه.</p>
-    <ul><li>لوحة مهام بمراحل وتعليقات</li><li>تنبيه قبل موعد المهمة، وملخص يومي الصبح</li><li>مشاريع بمراحل وجدول زمني وميزانية</li><li>ملفات المشروع بمجلده في قوقل درايف الشركة</li></ul></article>
-   <article class="card reveal"><span class="tag">المبيعات وتطوير الأعمال</span><h3>من أول تواصل للعقد</h3><p>الصفقة تمشي بمراحلها، والعرض ما يطلع قبل اعتماده.</p>
-    <ul><li>عملاء وصفقات بلوحة واحدة</li><li>عروض أسعار تحتاج اعتماد قبل ما تطلع</li><li>ملف كامل لكل جهة: سجل، ضريبة، عنوان، ومين يوقّع</li></ul></article>
-   <article class="card reveal"><span class="tag">المالية</span><h3>عقود وفواتير بلا ملاحقة</h3><p>العقد من نموذجكم، والفاتورة من دفعات العقد.</p>
-    <ul><li>عقود تتعبّى من نماذج وورد حقكم وتطلع PDF</li><li>فواتير ودفعات وإشعارات دائنة لمتابعة التحصيل</li><li>ملخص شهري: التحصيل، والسداد بالوقت، والمتأخر</li></ul></article>
+  <div class="depts">
+   <div class="dept reveal"><div><h3>المهام والمشاريع</h3><p>شغل كل يوم من البداية للتسليم. كل مهمة لها مسؤول وموعد، وكل مشروع بمراحله وفريقه.</p></div>
+    <ul><li>لوحة مهام بمراحل وتعليقات</li><li>تنبيه قبل موعد المهمة، وملخص يومي الصبح</li><li>مشاريع بمراحل وجدول زمني وميزانية</li><li>ملفات المشروع بمجلده في قوقل درايف الشركة</li></ul></div>
+   <div class="dept reveal"><div><h3>المبيعات وتطوير الأعمال</h3><p>من أول تواصل للعقد. الصفقة تمشي بمراحلها، والعرض ما يطلع قبل اعتماده.</p></div>
+    <ul><li>عملاء وصفقات بلوحة واحدة</li><li>عروض أسعار تحتاج اعتماد قبل ما تطلع</li><li>ملف كامل لكل جهة: السجل والضريبة والعنوان ومين يوقّع</li></ul></div>
+   <div class="dept reveal"><div><h3>المالية</h3><p>عقود وفواتير بلا ملاحقة. العقد من نموذجكم، والفاتورة من دفعات العقد.</p></div>
+    <ul><li>عقود تتعبّى من نماذج وورد حقكم وتطلع PDF</li><li>فواتير ودفعات وإشعارات دائنة لمتابعة التحصيل</li><li>ملخص شهري: التحصيل، والسداد بالوقت، والمتأخر</li></ul></div>
   </div>
  </div>
 </section>
@@ -347,40 +441,42 @@ footer a{text-decoration:none}footer a:hover{color:var(--paper)}
 <section class="band" id="mail">
  <div class="wrap split">
   <div>
-   <p class="eyebrow reveal">بريد الشركة</p>
-   <h2 class="disp reveal">حوّلوا الإيميل، ويروح لمكانه.</h2>
+   <h2 class="disp reveal">حوّلوا الإيميل لبريد الشركة، ويروح لمكانه.</h2>
    <p class="sub reveal">لكل شركة عنوان خاص. حوّلوا له أي إيميل: إذا فيه رقم مشروع أو فاتورة، أو جاي من عميل معروف، يتربط تلقائي، وغيره تصنّفونه بضغطة. والرد على نفس المحادثة ينضم لها تلقائي.</p>
   </div>
   <div class="mail reveal" aria-label="مثال من بريد فنجان">
    <div class="addr">حوّل إلى <span class="mono">c-…@in.funjan.ai</span></div>
-   <div class="mrow"><b>Re: عرض حملة الواحة</b><span class="pill lk">صفقة · حملة الواحة</span><small>حوّلته أنت · قبل 5 دقايق</small></div>
-   <div class="mrow"><b>[P-014] مسودة الفيديو الثانية</b><span class="pill lk">مشروع · إطلاق المنتج</span><small>حوّلته نورة · اليوم 9:48 ص</small></div>
-   <div class="mrow"><b>طلب إجازة</b><span class="pill lk">الموارد البشرية</span><small>وصل لعنوان القسم · أمس</small></div>
-   <div class="mrow"><b>استفسار عام</b><span class="pill">ينتظر تصنيف</span><small>حوّله فهد · أمس</small></div>
+   <div class="mrow"><b>Re: عرض حملة الواحة</b><span class="pill lk">صفقة: حملة الواحة</span><small>حوّلته أنت، قبل 5 دقايق</small></div>
+   <div class="mrow"><b>[P-014] مسودة الفيديو الثانية</b><span class="pill lk">مشروع: إطلاق المنتج</span><small>حوّلته نورة، اليوم 9:48 ص</small></div>
+   <div class="mrow"><b>طلب إجازة</b><span class="pill lk">الموارد البشرية</span><small>وصل لعنوان القسم أمس</small></div>
+   <div class="mrow"><b>استفسار عام</b><span class="pill">ينتظر تصنيف</span><small>حوّله فهد أمس</small></div>
   </div>
  </div>
 </section>
 
 <section class="band">
  <div class="wrap">
-  <p class="eyebrow reveal">ملخص المالية</p>
-  <h2 class="disp reveal">الشهر بنظرة وحدة.</h2>
+  <h2 class="disp reveal">ملخص المالية: الشهر بنظرة وحدة.</h2>
   <p class="sub reveal">من فواتيركم الحقيقية. وإذا الفواتير للحين قليلة، فنجان يقولكم إن البيانات ما تكفي، بدل نسبة تضلّل.</p>
-  <div class="gauges" id="gauges">
-   <div class="g reveal"><h3>نسبة التحصيل</h3><svg viewBox="0 0 200 112" aria-hidden="true"><path class="tr" d="M 180 100 A 80 80 0 0 0 20 100" pathLength="100"/><path class="fl" data-v="78" d="M 180 100 A 80 80 0 0 0 20 100" pathLength="100"/></svg><p class="num">78.3<span>%</span></p><small>مثال توضيحي</small></div>
-   <div class="g reveal"><h3>السداد بالوقت</h3><svg viewBox="0 0 200 112" aria-hidden="true"><path class="tr" d="M 180 100 A 80 80 0 0 0 20 100" pathLength="100"/><path class="fl" data-v="64" d="M 180 100 A 80 80 0 0 0 20 100" pathLength="100"/></svg><p class="num">64.0<span>%</span></p><small>مثال توضيحي</small></div>
-   <div class="g bad reveal"><h3>المتأخر</h3><svg viewBox="0 0 200 112" aria-hidden="true"><path class="tr" d="M 180 100 A 80 80 0 0 0 20 100" pathLength="100"/><path class="fl" data-v="21" d="M 180 100 A 80 80 0 0 0 20 100" pathLength="100"/></svg><p class="num">21.5<span>%</span></p><small>مثال توضيحي</small></div>
+  <div class="fin" id="gauges">
+   <div class="g reveal" id="gmain"><svg viewBox="0 0 200 112" aria-hidden="true"><path class="tr" d="M 180 100 A 80 80 0 0 0 20 100" pathLength="100"/><path class="fl" style="--v:78" d="M 180 100 A 80 80 0 0 0 20 100" pathLength="100"/></svg><p class="num">78.3<span>%</span></p><h3>نسبة التحصيل</h3></div>
+   <div class="reveal">
+    <div class="figs">
+     <div><b>السداد بالوقت</b><span class="n">64.0<span>%</span></span></div>
+     <div><b>المتأخر</b><span class="n bad">21.5<span>%</span></span></div>
+    </div>
+    <p class="ex">أرقام مثال توضيحي.</p>
+   </div>
   </div>
  </div>
 </section>
 
 <section class="band" id="trust">
  <div class="wrap">
-  <p class="eyebrow reveal">بياناتكم لكم</p>
-  <h2 class="disp reveal">مبني على إن بيانات شركتكم ما يشوفها غير فريقكم.</h2>
+  <h2 class="disp reveal">بياناتكم لكم: مبني على إن بيانات شركتكم ما يشوفها غير فريقكم.</h2>
   <div class="facts">
    <div class="fact reveal"><b>معزولة</b><p>بيانات كل شركة مفصولة على مستوى قاعدة البيانات نفسها، مو بس بالواجهة.</p></div>
-   <div class="fact reveal"><b>وين تنحفظ</b><p>العقود وملفات المشاريع ومستندات ملف الجهة بقوقل درايف شركتكم. والعملاء والصفقات والفواتير ونص الإيميلات بقاعدة بيانات فنجان، ومرفقات الإيميل ما نحفظها، نحفظ أسماءها بس.</p></div>
+   <div class="fact reveal"><b>وين تنحفظ</b><p>العقود وملفات المشاريع ومستندات ملف الجهة بقوقل درايف شركتكم. والعملاء والصفقات والفواتير ونص الإيميلات بقاعدة بيانات فنجان. ومرفقات الإيميل ما نحفظها، نحفظ أسماءها بس.</p></div>
    <div class="fact reveal"><b>بلا كلمات سر</b><p>الدخول بحساب قوقل أو مايكروسوفت، وتستفيدون من التحقق بخطوتين عندهم.</p></div>
    <div class="fact reveal"><b>إيميل موثّق</b><p>البريد اللي يوصل يتحقق فنجان من توقيعه، والمزوّر يترفض.</p></div>
    <div class="fact reveal"><b>الذكاء الاصطناعي</b><p>مقفول إلا إذا طلبتوا تفعيله، وله حد شهري.</p></div>
@@ -390,18 +486,8 @@ footer a{text-decoration:none}footer a:hover{color:var(--paper)}
 </section>
 
 <section class="band" id="faq">
- <style>
- .qa{margin-top:36px;border-top:1px solid var(--line);max-width:820px}
- .qa details{border-bottom:1px solid var(--line)}
- .qa summary{cursor:pointer;list-style:none;padding:20px 0;font-weight:600;font-size:17px;display:flex;justify-content:space-between;gap:16px;min-height:44px}
- .qa summary::-webkit-details-marker{display:none}
- .qa summary:after{content:"+";color:var(--mute);font-size:22px;line-height:1}
- .qa details[open] summary:after{content:"−"}
- .qa p{margin:0 0 20px;color:var(--mute);max-width:64ch}
- </style>
  <div class="wrap">
-  <p class="eyebrow reveal">أسئلة</p>
-  <h2 class="disp reveal">قبل ما تسجّلون.</h2>
+  <h2 class="disp reveal">أسئلة قبل ما تسجّلون.</h2>
   <div class="qa reveal">
    <details><summary>هل فواتير فنجان فواتير ضريبية؟</summary><p>لا. فواتير فنجان للمتابعة الداخلية: الدفعات والتحصيل والمتأخر. والفاتورة الضريبية تطلع من نظامكم المعتمد للفوترة الإلكترونية.</p></details>
    <details><summary>وين تنحفظ بياناتنا؟</summary><p>العقود وملفات المشاريع بقوقل درايف شركتكم. وباقي البيانات حاليًا بقاعدة بيانات فنجان على خوادم في ألمانيا، معزولة لكل شركة، وخطتنا ننقلها لخوادم داخل السعودية. والتفاصيل كاملة بصفحة <a href="privacy.html">الخصوصية</a>.</p></details>
@@ -416,8 +502,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--paper)}
 <section class="band" id="trial">
  <div class="wrap">
   <div class="trial reveal">
-   <p class="eyebrow">المرحلة التجريبية</p>
-   <h2 class="disp">جرّبوه مجانًا، وقولوا لنا رأيكم.</h2>
+   <h2 class="disp">المرحلة التجريبية: جرّبوه مجانًا، وقولوا لنا رأيكم.</h2>
    <p class="sub">كل المزايا مفتوحة، والذكاء الاصطناعي بطلب منكم. وما راح يكون فيه دفع إلا بعد ما نكمل تسجيلنا الرسمي ونتوافق مع متطلبات الفوترة الإلكترونية، ونبلغكم بالأسعار قبلها.</p>
    <ul><li>بدون بطاقة</li><li>فريقكم كامل</li><li>ملاحظاتكم توصلنا مباشرة</li><li>تحذفون بياناتكم متى ما بغيتوا</li></ul>
    <a class="btn go" href="https://app.funjan.ai/">ابدأ مجانًا</a>
@@ -442,40 +527,53 @@ footer a{text-decoration:none}footer a:hover{color:var(--paper)}
  // ظهور الأقسام عند الوصول لها
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.15});
  document.querySelectorAll('.reveal').forEach(n=>reduce?n.classList.add('in'):io.observe(n));
- // العدّادات تمتلي لما تبان
- const gio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.querySelectorAll('.fl').forEach(p=>p.style.strokeDasharray=`${p.dataset.v} 100`);gio.unobserve(e.target);}}),{threshold:.3});
- const gs=document.getElementById('gauges');reduce?gs.querySelectorAll('.fl').forEach(p=>p.style.strokeDasharray=`${p.dataset.v} 100`):gio.observe(gs);
- // نافذة التطبيق: الأقسام تتبدّل كل 5 ثواني، تقف عند المرور، والضغط يثبّت القسم
- const app=document.getElementById('app'),tabs=[...app.querySelectorAll('[role=tab]')],panes=[...app.querySelectorAll('.pane')],track=[...document.querySelectorAll('#track .node')];
+ // نافذة التطبيق: الجولة تتبدّل كل 5 ثواني، تقف عند المرور، والضغط يثبّت القسم
+ const app=document.getElementById('app'),tour=document.getElementById('tour'),tabs=[...tour.querySelectorAll('[role=tab]')],panes=[...app.querySelectorAll('.pane')],track=[...document.querySelectorAll('#track .node')];
+ const pills=document.getElementById('pills'),ind=document.getElementById('ind'),wtitle=document.getElementById('wtitle'),wtabs=document.getElementById('wtabs'),gear=app.querySelector('.w-ic[data-p=prefs]');
+ // كل محطة من الجولة: أي صفحة مفتوحة في التطبيق، وعنوانها وتاباتها مثل التطبيق نفسه
+ const MAP=[
+  {p:'tasks',t:'المهام',tabs:['المهام','دورة العمل'],on:1},
+  {p:'tasks',t:'المهام',tabs:['المهام','دورة العمل'],on:0},
+  {p:'projects',t:'إطلاق منتج',tabs:['نظرة عامة','المهام','المراسلات'],on:0},
+  {p:'sales',t:'المبيعات',tabs:['مسار الصفقات','العملاء','المتابعات'],on:0},
+  {p:'finance',t:'المالية',tabs:['الملخص','الفواتير والتحصيل','العروض والعقود'],on:1},
+  {p:'team',t:'الفريق',tabs:[],on:0},
+  {p:'prefs',t:'الإعدادات',tabs:['حسابي','الشركة','الذكاء الاصطناعي'],on:2}];
+ function place(){const on=pills.querySelector('li.on');if(!on){ind.style.opacity=0;return;}ind.style.opacity=1;const a=pills.getBoundingClientRect(),b=on.getBoundingClientRect();ind.style.setProperty('--x',(b.left-a.left-pills.clientLeft)+'px');ind.style.setProperty('--w',b.width+'px');}
+ function chrome(i){const m=MAP[i];pills.querySelectorAll('li[data-p]').forEach(l=>l.classList.toggle('on',l.dataset.p===m.p));gear.classList.toggle('on',m.p==='prefs');place();
+  wtitle.textContent=m.t;wtabs.innerHTML=m.tabs.map((x,j)=>`<span${j===m.on?' class="on"':''}>${x}</span>`).join('');}
+ if('ResizeObserver' in window)new ResizeObserver(place).observe(pills);
  const DUR=5000;let cur=-1,timer=null,cyc=null,auto=!reduce,seen=false;
  function cycle(on){clearInterval(cyc);track.forEach(n=>n.classList.remove('done','cur'));if(!on)return;
   if(reduce){track.forEach((n,i)=>n.classList.add(i<5?'done':'cur'));return;}
   let k=0;const step=()=>{track.forEach((n,i)=>{n.classList.toggle('done',i<k);n.classList.toggle('cur',i===k);});if(k<5)k++;else clearInterval(cyc);};step();cyc=setInterval(step,320);}
+ let t0=0;
  function go(i,focus){
-  if(i===cur)return;cur=i;
+  if(i===cur)return;cur=i;t0=performance.now();
   tabs.forEach((t,j)=>{t.setAttribute('aria-selected',j===i);t.tabIndex=j===i?0:-1;});
   panes.forEach((p,j)=>{p.classList.toggle('show',j===i);p.classList.remove('act');});
   void panes[i].offsetWidth;requestAnimationFrame(()=>panes[i].classList.add('act'));
-  cycle(i===0);
-  const rl=tabs[i].parentElement;if(rl.scrollWidth>rl.clientWidth+2){const tr=tabs[i].getBoundingClientRect(),rr=rl.getBoundingClientRect();rl.scrollBy({left:tr.left+tr.width/2-(rr.left+rr.width/2),behavior:reduce?'auto':'smooth'});}
+  chrome(i);cycle(i===0);
   if(focus)tabs[i].focus();
-  app.classList.remove('run');void app.offsetWidth;if(auto&&seen)app.classList.add('run');
+  tour.classList.remove('run');void tour.offsetWidth;if(auto&&seen)tour.classList.add('run');
   clearTimeout(timer);if(auto&&seen)timer=setTimeout(next,DUR);
  }
  const next=()=>go((cur+1)%tabs.length);
- function stop(){auto=false;clearTimeout(timer);app.classList.remove('run','hold');app.classList.add('stop');}
+ function stop(){auto=false;clearTimeout(timer);tour.classList.remove('run','hold');tour.classList.add('stop');}
  tabs.forEach((t,i)=>{t.addEventListener('click',()=>{stop();go(i);});
   t.addEventListener('keydown',e=>{const n=tabs.length,d={ArrowLeft:1,ArrowRight:-1,ArrowDown:1,ArrowUp:-1}[e.key];let j=d?(i+d+n)%n:e.key==='Home'?0:e.key==='End'?n-1:-1;if(j>=0){e.preventDefault();stop();go(j,true);}});});
- app.addEventListener('focusin',()=>{if(auto)stop();});
- const mq=matchMedia('(max-width:560px)'),ori=()=>tabs[0].parentElement.setAttribute('aria-orientation',mq.matches?'horizontal':'vertical');ori();mq.addEventListener?.('change',ori);
- let left=0,t0=0;
- app.addEventListener('pointerenter',()=>{if(!auto)return;clearTimeout(timer);left=Math.max(600,DUR-(performance.now()-t0));app.classList.add('hold');});
- app.addEventListener('pointerleave',()=>{if(!auto)return;app.classList.remove('hold');timer=setTimeout(next,left);});
- const _go=go;go=(i,f)=>{t0=performance.now();_go(i,f);};
- if(reduce)app.classList.add('stop');
+ app.addEventListener('focusin',()=>{if(auto)stop();});tour.addEventListener('focusin',()=>{if(auto)stop();});
+ let left=0;
+ const hold=()=>{if(!auto)return;clearTimeout(timer);left=Math.max(600,DUR-(performance.now()-t0));tour.classList.add('hold');};
+ const resume=()=>{if(!auto)return;tour.classList.remove('hold');timer=setTimeout(next,left);};
+ app.addEventListener('pointerenter',hold);app.addEventListener('pointerleave',resume);
+ if(reduce)tour.classList.add('stop');
  go(0);
  const vio=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting&&auto&&!seen){seen=true;const c=cur;cur=-1;go(c<0?0:c);}else if(!e.isIntersecting&&auto&&seen){clearTimeout(timer);seen=false;}}),{threshold:.4});
  vio.observe(app);
+ // ملخص المالية: الدائرة تمتلي لما تبان
+ const gm=document.getElementById('gmain');
+ if(reduce)gm.classList.add('in');else new IntersectionObserver((es,o)=>es.forEach(e=>{if(e.isIntersecting){gm.classList.add('in');o.disconnect();}}),{threshold:.3}).observe(gm);
 })();
 </script>
 </body>
